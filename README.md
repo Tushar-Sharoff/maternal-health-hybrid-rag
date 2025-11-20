@@ -32,8 +32,8 @@ The pipeline uses **SQLite** to manage file ingestion state and **Milvus** as th
 
 ```sh
 # Clone the repository
-git clone [https://github.com/TSMayur/Suketha.git](https://github.com/TSMayur/Suketha.git)
-cd Suketha
+git clone https://github.com/admin-suketa/ai-rag.git
+cd ai-rag
 
 # Install all dependencies using Poetry
 poetry install
