@@ -12,6 +12,7 @@ class DocumentType(str, Enum):
     DOCX = "docx"
     CSV = "csv"
     TSV = "tsv"
+    XLSX = "xlsx"
 
 class ChunkingMethod(str, Enum):
     RECURSIVE = "recursive"
@@ -39,6 +40,7 @@ class Chunk(BaseModel):
     chunk_id: str = Field(..., alias="id")
     doc_id: str
     doc_name: str
+    source_id: str = ""
     chunk_index: int
     chunk_text: str 
     chunk_size: int

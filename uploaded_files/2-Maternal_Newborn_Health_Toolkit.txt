@@ -1,0 +1,9660 @@
+Maternal and Newborn Health Toolkit
+To provide quality maternal and newborn health services
+at health facilities in India
+Maternal Health Division
+Ministry of Health & Family Welfare
+Government of India
+January 2013
+
+Maternal and Newborn Health Toolkit
+
+Hkkjr ljdkj
+LokLF; ,oa ifjokj dY;k.k ea=ky;
+fuekZ.k Hkou] ubZ fnYyh & 110108
+Anuradha Gupta, IAS
+
+Government of India
+Ministry of Health & Family Welfare
+Nirman Bhavan, New Delhi - 110108
+
+Additional Secretary &
+Mission Director, NRHM
+Telefax : 23062157
+E-mail : anuradha-gupta@hotmail.com
+
+PREFACE
+With the launch of many new initiatives such as Janani Suraksha Yojana (JSY)
+and Janani Shishu Suraksha Karyakram (JSSK) there has been a sharp surge in
+institutional deliveries across States. Several steps have been taken to cope with the
+increasing case loads at public health facilities. As a major beginning, 100 bedded
+Maternal & Child Health Hospitals wings have been sanctioned in this year which will
+add more than 25,000 beds for mothers and children in a bid to improve the quality of
+services.
+Our past experience indicates that lack of standardization of design in terms of
+infrastructure, equipment, HR, infection prevention and control and also referral
+models have been major bottlenecks in ensuring quality maternal and neonatal health
+services.
+Maternal Health Division therefore embarked on extensive deliberations with
+experts, development partners and other stakeholders in designing a Mother &
+Newborn Health (MNH) Toolkit which lays out in detail uniform and standard designs
+and protocols for setting up state of the art maternal and newborn facilities at different
+levels. The toolkit would also be useful for improving the existing Labour
+room/OT/wards.
+Improving quality has a special focus in the 12th Fiver Year Plan and is an
+important conditionality in this year's ROP. I would therefore hope that the state policy
+makers and programme managers would use this tool kit optimally. The MNH toolkit,
+I am sure will help in planning and operationalizing safe motherhood services with
+dignity and quality for lakhs of women approaching public health maternity facilities in
+all the States.
+
+(Anuradha Gupta)
+New Delhi
+11.01.2013
+
+Preface
+
+iii
+
+Maternal and Newborn Health Toolkit
+
+Hkkjr ljdkj
+LokLF; ,oa ifjokj dY;k.k ea=ky;
+fuekZ.k Hkou] ubZ fnYyh & 110108
+Dr. RAKESH KUMAR, I.A.S.
+
+Government of India
+Ministry of Health & Family Welfare
+Nirman Bhavan, New Delhi - 110108
+
+JOINT SECRETARY
+Telefax : 23061723
+E-mail : rkumar92@hotmail.com
+
+FOREWORD
+Timely provision of emergency obstetric care and routine essential obstetric
+and newborn care are the key strategies for reduction of Maternal and Neonatal
+morbidity and mortality. Mother and newborn is a dyad, hence the service packages
+should be designed to provide care to the mother from antenatal to postnatal period.
+Essential newborn care should start soon after delivery and continue thereafter.
+However, during various field visits (such as JRM, CRM, IMT) it has been
+observed that there are weakness and substantial gaps in the type of care provided
+during pregnancy and childbirth. One of the reasons being lack of orientation of state
+programme officers in effective planning for provision of quality maternal and
+newborn health services at public health facilities.
+The toolkit aims to provide knowledge/information on standardized maternal
+and neonatal care package across the country to provide quality services at public
+health institutions. Most of the information given in this toolkit has been taken out from
+the existing various guidelines. The additions however are on making state of the art
+MCH wing, labour room, ward, and OT etc, with complete technical protocols in place.
+The MNH toolkit will help the programme officers in operationalizing the
+health facilities in providing quality care to the best of client satisfaction.
+
+(Dr. Rakesh Kumar)
+
+Healthy Village, Healthy Nation
+
+,M~l & tkudkjh gh cpko gS
+Talking about AIDS is taking care of each other
+
+Foreword
+
+v
+
+Maternal and Newborn Health Toolkit
+
+Hkkjr ljdkj
+LokLF; ,oa ifjokj dY;k.k ea=ky;
+fuekZ.k Hkou] ubZ fnYyh & 110108
+Dr. H. BHUSHAN
+Deputy Commissioner (MH)
+Telefax : 23062930
+E-mail : drhbhushan@gmail.com
+
+Government of India
+Ministry of Health & Family Welfare
+Nirman Bhavan, New Delhi - 110108
+
+ACKNOWLEDGEMENT
+To accelerate the decline in MMR it is necessary to improve the quality of care
+being rendered at the public health facility. During the field visits, it has been observed
+that there is a lack in knowledge on how to design and place a client friendly facility
+which renders quality services with dignity and respect to the mother and baby.
+The Maternal and Newborn Health toolkit has been developed to help
+programme managers and clinicians in organizing the critical areas of service provision
+as per standards laid down in the toolkit for Maternal and Neonatal Health (MNH)
+services in the States and districts. These guidelines for toolkit have come up after
+thorough deliberations and sustained efforts of Maternal Health Division of this
+Ministry and other stakeholders.
+I would like to express my sincere gratitude to Ms. Anuradha Gupta, AS &
+MD, NRHM, GOI for conceptualizing this idea and guiding us in preparing this toolkit
+with special focus for improving the condition and protocols of labour room. I would
+also like to thank Dr. Rakesh Kumar, JS (RCH), MOHFW for his regular technical
+guidance and administrative support in completing this process of developing toolkit.
+I would also like to acknowledge the support given by Mission Director
+(NRHM), Govt. of Maharashtra and Mission Director (NRHM), Govt. of Madhya
+Pradesh for facilitating the deliberations and technical assistance. I would like to
+acknowledge the contribution of UNICEF particularly Dr. V. K. Anand, Dr. Malalay
+Ahmadzai & Dr. Ritu Agarwal in initiating the process and technical inputs. The
+support and inputs given by the technical officers of development partners i.e. UNFPA,
+WHO, has been valuable. I must thank Dr. Bulbul Sood, Country Director, JHPIEGO
+and her team for their proactive support in framing these guidelines.
+My sincere thanks to Dr. P. Padmanaban, and Mr. K. Prasanth from NHSRC
+who always joined the expert group deliberations even though they had to cancel their
+other commitments. I must acknowledge the fact that all the National and State experts
+participated in the deliberations particularly Dr. Aboli Gore, MP TAST, Dr. Archana
+
+Acknowledgement
+
+vii
+
+Maternal and Newborn Health Toolkit
+
+Mishra, DD(MH), Govt. of MP, Dr. Alka Gupta, Govt. of Chhattisgarh, Dr. Poonam
+Shivkumar, MGIMS Sewagram, Dr. Manju Chuggani, Principal, Jamia Hamdard
+College of Nursing, for their valuable inputs.
+I would like to appreciate the contribution given by Child Health and Family
+Planning Division of this Ministry for their contribution in framing these guidelines.
+The technical support given by Dr. Manisha Malhotra, DC(MH), Dr. Dinesh Baswal,
+DC(MH), Dr. Ravinder Kaur, Dr. Pushkar Kumar, and Dr. Rajeev Agarwal, all Senior
+Consultants MH Division, helped in firming the technical components and also in
+bringing final edited version of this document.
+It is my earnest request to all the States Mission Directors and Program
+Officers to take personal initiative in changing the outlook of maternity wing
+particularly Labour Room, OT, Wards as per the standards given in the guidelines so
+that Standard treatment protocols are followed in order to ensure quality service to
+every pregnant women, mothers and newborn accessing public health facilities.
+
+(Dr. H. Bhushan)
+
+New Delhi
+Dated 11.01.013
+
+viii
+
+Acknowledgement
+
+Maternal and Newborn Health Toolkit
+
+List of Contributors
+1
+
+Ms. Anuradha Gupta
+
+AS & MD, MoHFW
+
+2
+
+Dr. Rakesh Kumar
+
+JS, RCH, MoHFW
+
+3
+
+Dr. Himanshu Bhushan
+
+DC (MH), MoHFW
+
+4
+
+Dr. Manisha Malhotra
+
+DC (MH), MoHFW
+
+5
+
+Dr. Dinesh Baswal
+
+DC (MH), MoHFW
+
+6
+
+Dr. S. K. Sikdar
+
+DC (FP), MoHFW
+
+7
+
+Dr. P. K. Prabhakar
+
+DC (CH), MoHFW
+
+8
+
+Dr. P. Padmanaban
+
+Advisor, NHSRC, MoHFW
+
+9
+
+Mr. K. S. Prasanth
+
+Senior Consultant, NHSRC, MoHFW
+
+10
+
+Dr. Manju Chhugani
+
+Principal, Jamia Hamdard
+
+11
+
+Dr. Archana Mishra
+
+DD (MH), GoMP
+
+12
+
+Dr. Alka Gupta
+
+DD (MH), Government of Chattisgarh
+
+13
+
+Dr. Poonam Varma Shivkumar
+
+Prof. Of OBGY, MGIMS, Wardha
+
+14
+
+Dr. Dinesh Agarwal
+
+UNFPA
+
+15
+
+Dr. Aboli Gore
+
+MP- TAST, Bhopal
+
+16
+
+Dr. Malalay Ahmadzai
+
+UNICEF
+
+17
+
+Dr. Pavitra Mohan
+
+UNICEF
+
+18
+
+Dr. V. K. Anand
+
+UNICEF
+
+19
+
+Dr. Ritu Agrawal
+
+UNICEF
+
+20
+
+Dr. Bulbul Sood
+
+Country Director Jhpiego
+
+21
+
+Dr. Somesh Kumar
+
+Jhpiego
+
+22
+
+Dr. Rashmi Asif
+
+Jhpiego
+
+23
+
+Dr. Ravinder Kaur
+
+Sr. Consultant, MH, MoHFW
+
+24
+
+Dr. Pushkar Kumar
+
+Lead Consultant, MH, MoHFW
+
+25
+
+Dr. Renu Shrivastava
+
+Consultant, CH Division, MoHFW
+
+26
+
+Dr. Rajeev Agarwal
+
+Sr. Mgt. Consultant, MH, MoHFW
+
+List of Contributors
+
+ix
+
+Maternal and Newborn Health Toolkit
+
+Table of Contents
+Abbreviations
+
+xiii
+
+Introduction
+
+1
+
+Chapter 1
+Planning and Organizing MNH Services
+
+17
+
+Chapter 2
+Infection Prevention
+
+61
+
+Chapter 3
+Capacity Development
+
+67
+
+Chapter 4
+Reporting and Recording System
+
+73
+
+Chapter 5
+Referral Transport
+
+79
+
+Chapter 6
+Quality Assurance
+
+83
+
+Annexures
+
+87
+
+Table of Contents
+
+xi
+
+Maternal and Newborn Health Toolkit
+
+Abbreviations
+AMTSL
+
+Active Management of
+Third Stage of Labour
+
+CTT
+
+Conventional
+Tubectomy
+
+ANC
+
+Ante Natal Care
+
+DDK
+
+ANM
+
+Auxiliary Nurse
+Midwife
+
+Disposable Delivery
+Kit
+
+DEO
+
+Data Entry Operator
+
+DH
+
+District Hospital
+
+DLHS
+
+District Level Health
+Survey
+
+DP
+
+Delivery Point
+
+EDD
+
+Expected Date of
+Delivery
+
+EDL
+
+Essential Drug List
+
+EmOC
+
+Emergency Obstetric
+Care
+
+ENBC
+
+Essential New Born
+Care
+
+EVA
+
+Electric Vacuum
+Aspiration
+
+FIGO
+
+International
+Federation of
+Gynaecology and
+Obstetrics
+
+FIMNCI
+
+Facility based
+Integrated
+Management of
+Neonatal & Childhood
+Illnesses
+
+ART
+
+Anti-Retroviral
+Therapy
+
+ASHA
+
+Accredited Social
+Health Activist
+
+AWC
+
+Anganwadi Centre
+
+BEmOC
+
+Basic Emergency
+Obstetric Care
+
+BMO
+
+Block Medical Officer
+
+BP
+
+Blood Pressure
+
+BPL
+
+Below Poverty Line
+
+BSU
+
+Blood Storage Unit
+
+CBR
+
+Crude Birth Rate
+
+CEmOC
+
+Comprehensive
+Emergency Obstetric
+Care
+
+CFL
+
+Compact Fluorescent
+Lamp
+
+CHC
+
+Community Health
+Centre
+
+CMO
+
+Chief Medical Officer
+
+CS
+
+Civil Surgeon
+
+FP
+
+Family Planning
+
+CSSD
+
+Central Sterile Supply
+Department
+
+FPOT
+
+Family Planning
+Operation Theatre
+Abbreviations
+
+xiii
+
+Maternal and Newborn Health Toolkit
+
+FRU
+
+First Referral Unit
+
+GoI
+
+Government of India
+
+Hb
+
+Hemoglobin
+
+HBNC
+
+Home Based Newborn
+care
+
+HIV/AIDS
+
+Human Immuno
+deficiency Virus/
+Acquired Immune
+Deficiency Syndrome
+
+HLD
+
+High Level
+Disinfection
+
+IPHS
+
+Indian Public Health
+Standards
+
+IU
+
+International Unit
+
+IUCD
+
+Intra Uterine
+Contraceptive Device
+
+IV
+
+Intra Venous
+
+JSSK
+
+Janani Shishu
+Suraksha Karyakram
+
+JSY
+
+Janani Suraksha
+Yojana
+
+KMC
+
+Kangaroo Mother Care
+
+L1, L2, L3
+
+Level 1, Level 2,
+Level 3
+
+LBW
+
+Low Birth Weight
+
+HMIS
+
+Health Management
+Information System
+
+HR
+
+Human Resource
+
+I/C
+
+In-Charge
+
+LCD
+
+Liquid Crystal Display
+
+ICTC
+
+Integrated Counselling
+and Testing Centre
+
+LHV
+
+Lady Health Visitor
+
+ICU
+
+Intensive Care Unit
+
+LR
+
+Labour Room
+
+IEC
+
+Information, Education
+and Communication
+
+LSAS
+
+Life Saving Anesthesia
+Skills
+
+IFA
+
+Iron and Folic Acid
+
+LSCS
+
+Lower Segment
+Caesarian Section
+
+IMEP
+
+Infection Management
+and Environment Plan
+
+LT
+
+Lab Technician
+
+IMNCI
+
+Integrated
+Management of
+Neonatal & Childhood
+Illnesses
+
+LTT
+
+Laparoscopic
+Tubectomy
+
+MCH
+
+Maternal and Child
+Health
+
+MCP
+
+Mother & Child
+Protection
+
+MCTS
+
+Mother and Child
+Tracking System
+
+IMR
+
+Infant mortality Rate
+
+INC
+
+Intra Natal Care
+
+IPD
+
+Inpatient Department
+
+xiv
+
+Abbreviations
+
+Maternal and Newborn Health Toolkit
+
+MDG
+
+Millennium
+Development Goal
+
+NRHM
+
+National Rural Health
+Mission
+
+MDR
+
+Maternal Death
+Review
+
+NSSK
+
+Navjat Shishu
+Suraksha Karyakram
+
+MH
+
+Maternal Health
+
+NSV
+
+Non Scalpel
+Vasectomy
+
+MMR
+
+Maternal Mortality
+Ratio
+
+MNH
+
+Maternal & Neonatal
+Health
+
+MO
+
+Medical Officer
+
+MoHFW
+
+Ministry of Health and
+Family Welfare
+
+MP
+
+Malaria Parasite
+
+MPW
+
+Multipurpose Worker
+
+MTP
+
+Ob/Gyn/OBG Obstetrician and
+Gynecologists
+OPD
+
+Out Patient
+Department
+
+OT
+
+Operation Theatre
+
+P/V
+
+Per Vaginum
+
+PEP
+
+Post Exposure
+Prophylaxis
+
+PHC
+
+Primary Health Centre
+
+Medical Termination of
+Pregnancy
+
+PIH
+
+Pregnancy Induced
+Hypertension
+
+MVA
+
+Manual Vacuum
+Aspiration
+
+PNC
+
+Post Natal Care
+
+PPIUCD
+NBCC
+
+Newborn Care Corner
+
+NBSU
+
+New Born Stabilization
+Unit
+
+Post-partum Intra
+Uterine Contraceptive
+Device
+
+PPS
+
+Post-partum
+Sterilisation
+
+PPOT
+
+Post-partum Operation
+Theatre
+
+PW
+
+Pregnant woman
+
+PPH
+
+Post-partum
+Haemorrhage
+
+PPTCT
+
+Preventing Parent to
+Child Transmission
+
+RCH
+
+Reproductive and
+Child Health
+Programme
+
+ND
+
+Normal Delivery
+
+NACO
+
+National Aids Control
+Organization
+
+NFHS
+
+National Family
+Health Survey
+
+NG
+
+Naso Gastric
+
+NMR
+
+Neonatal Mortality
+Rate
+
+NRC
+
+Nutritional
+Rehabilitation Centre
+
+Abbreviations
+
+xv
+
+Maternal and Newborn Health Toolkit
+
+xvi
+
+RDK
+
+Rapid Diagnostic Kit
+
+SHCs
+
+Sub Health Centre
+
+RGI
+
+Registrar General of
+India
+
+SDH
+
+Sub District Hospital
+
+SN
+
+Staff Nurse
+
+RMNCH
+
+Reproductive Maternal
+Newborn and Child
+Heath
+
+SRS
+
+Sample Registration
+System
+
+RPR
+
+Rapid Plasma Reagin
+
+TT
+
+Tetanus Toxoid
+
+RTI/STI
+
+Reproductive Tract
+Infection/ Sexually
+Transmitted Infection
+
+TV
+
+Television
+
+U5MR
+
+Under-5 Mortality rate
+
+USG
+
+Ultra Sonography
+
+VHND
+
+Village Health &
+Nutrition Day
+
+SBA
+
+Skilled Birth Attendant
+
+SC
+
+Sub Centre
+
+SM
+
+Safe Motherhood
+
+WC
+
+Water Closet
+
+SNCU
+
+Special Newborn Care
+Unit
+
+WHO
+
+World Health
+Organization
+
+Abbreviations
+
+Maternal and Newborn Health Toolkit
+
+Introduction
+
+“Women are not dying because of a disease we cannot treat. They
+are dying because societies have yet to make the decision that
+their lives are worth saving.” Mamoud Fathalla, President of
+the International Federation of Gynecology and Obstetrics
+(FIGO), World Congress, Copenhagen 1997
+
+M
+
+aternal mortality is a sensitive indicator. It helps to understand the health
+care system of a country and also indicates the prevailing socio-economic
+scenario. India contributes to 20 per cent of global maternal deaths.
+Around 56,000 women die every year in the country due to pregnancy or
+pregnancy related causes. Over the last decade, there has been a decline in
+maternal mortality ratio (MMR) from 301 (SRS 2001-2003) to 212 (SRS 200709), yet the lifetime risk of death for a pregnant woman is one in seven. Despite the
+appreciable decline, the current MMR continues to be unacceptably high. Moreover,
+within the country, there is wide interstate and intrastate variation in MMR, with an
+MMR of 390 in Assam and 81 in Kerala1. Even within the states, MMR varies
+widely from one division/region to another, for example Jhansi and Faizabad
+divisions in Uttar Pradesh have MMR of 241 and 451, respectively.
+Causes of maternal deaths may be direct or indirect. The focus till now has largely
+been on addressing the direct causes of maternal deaths. However, indirect causes
+also need to be addressed to further reduce MMR and achieve the Million
+Development Goal (MDG) on MMR. The indirect causes that also include the socioeconomic determinants of health may be referred to as the three known delays:
+1) delay in making a decision on the need for medical care; 2) delay in reaching the
+appropriate facility in time; and 3) delay in initiating the correct treatment at the
+health facility.
+The Janani Suraksha Yojana (JSY) initiative under the aegis of the National Rural
+Health Mission (NRHM) resulted in a phenomenal increase in the rate of
+1
+
+SRS 2007–2009
+
+Introduction
+
+3
+
+Maternal and Newborn Health Toolkit
+
+institutional deliveries in India from 47 per cent as reported in the District Level
+Health Survey (DLHS-3, 2007-08) to 73 per cent in the Coverage Evaluation
+Survey (CES 2009). Yet, about 17 per cent births continue to take place at home
+and, even those women who come into the fold of institutional delivery are many a
+time deprived of quality services. The 12th Five Year Plan aims to bring all women
+during pregnancy and childbirth into the institutional fold so that delivery care
+services of good quality can be provided to them at the time of delivery at zero
+expense as envisioned under the Janani Shishu Suraksha Karyakram (JSSK)
+programme that entitles all pregnant women to absolutely free institutional delivery
+including C-section with a provision for free drugs, diagnostics, diet, blood and free
+transport from home to facility, between facilities and drop back home.
+Similarly, IMR has declined from 58 in 2005 to 44 per 1000 live births (Sample
+Registration Survey or SRS) in 2011. Of the 26 million babies born every year in
+India, about 870,000 babies die before the age of one month. According to SRS
+2010, neonatal mortality (NMR) contributes to about two-thirds of all infant deaths
+(NMR 33/1000 live births, IMR 47/1000 live births) and about half of under-5
+deaths in the country (U-5MR 59/1000, SRS 2010). Though IMR has shown a
+steady decline in the past few years (from 58/1000 in 2004 to 47/1000 in 2010),
+the decline in NMR has been disproportionately slow (from 37/1000 in 2004 to
+33/1000 in 2010).
+Figure 1: Causes of maternal deaths in India2
+
+Other
+Conditions
+
+38%
+
+34%
+
+8%
+Abortion
+
+5%
+5%
+
+Obstructed
+Labour
+
+Sepsis
+Hypertensive Disorders
+
+2
+
+4
+
+RGI (1997-2003)
+
+Introduction
+
+11%
+
+Haemorrhage
+
+Maternal and Newborn Health Toolkit
+
+Figure 2: Causes of under-5 deaths in India
+
+(2.35 million deaths; MR- 85.8)
+Pneumonia (16%)
+
+3
+
+Prematurity and low
+birthweight (14%)
+Ne
+o
+ta
+na
+l d
+
+Other
+infectious
+diseases (11%)
+
+Birth asphyxia and
+birth trauma (8%)
+
+4 3%
+eaths
+
+Neonatal
+infections* (12%)
+
+Tetanus (1%)
+
+Other (17%)
+
+Other (7%)
+(1%)
+(13%) Diarrhoeal
+diseases
+
+Under NRHM, there are a number of focused interventions for improving care of
+both the mother and the newborn, which include focus on improving access to
+skilled birth attendance and emergency obstetric care for all women in rural areas.
+On the demand side, JSY has led in overcoming many traditional barriers to
+institutional deliveries. This has led to an unprecedented surge in the proportion of
+institutional deliveries even in the low performing states.
+Capacity building trainings in Skilled Birth Attendance (SBA), Emergency Obstetric
+Care (EmOC), Life Saving Anesthesia Skills (LSAS), Use of Intra-uterine
+Contraceptive Devices (IUCD & PPIUCD), Navjat Shishu Suraksha Karyakram
+(NSSK), Home-based Newborn Care (HBNC), Integrated Management of Neonatal
+and Childhood Illness (IMNCI) along with establishment of First Referral Units
+(FRUs) and 24x7 Primary Health Centres (PHCs), Special Newborn Care Units
+(SNCUs), and New Born Care Corners (NBCCs) have enhanced access to critical
+maternal, newborn and child health services in health institutions. However, many
+of the health facilities designated for provision of BEmOC and CEmOC services are
+still not in a position to provide optimal quality of care.
+3
+
+The Million death study
+
+Introduction
+
+5
+
+Maternal and Newborn Health Toolkit
+
+To reduce MMR and IMR including NMR, strategies and interventions have to be
+tailored to specific needs and situations and implemented as a continuum of care;
+hence service packages have to be designed to provide care to the mother and
+newborn pair from antenatal to postnatal period. Essential newborn care should
+start soon after delivery and continue thereafter in the rest of the newborn period.
+The information provided in this toolkit is drawn on various existing guidelines with
+additional information on how to set up state-of-the-art maternal and child health
+(MCH) wings including labour rooms, wards, and operation theatres, complete with
+standard technical protocols. This MH toolkit will aid programme managers in
+operationalizing health facilities to provide optimal quality care to the utmost
+satisfaction of the clients accessing these facilities.
+
+Purpose of the toolkit
+The objective of this toolkit is to provide support and guidance to policymakers,
+programme officers, and managers to establish health facilities providing quality
+maternal and neonatal services.
+This toolkit provides answers to the following key questions:
+1.What are the underlying factors (e.g. delays) which can lead to maternal and
+neonatal deaths?
+2.What are the benchmarks/signal functions to provide quality MNH services?
+3.What are the standard, technical protocols for MNH services?
+4.How to design, organize, and manage MNH services at various levels
+including specific requirements for infrastructure, equipment, supplies, human
+resources, capacity building, recording/reporting at L1, L2, L3 MCH centres?
+
+End-users of the toolkit
+End-users of this MH toolkit will be hospital administrators and health facility
+managers, doctors in charge, nursing staff as well as nursing school faculty, and
+medical school faculty. It is expected that health managers at different levels of
+healthcare would be able to utilise the toolkit to improve the quality of maternal
+and neonatal care services in their health facilities.
+6
+
+Introduction
+
+Maternal and Newborn Health Toolkit
+
+Underlying factors (delays) which can lead to maternal
+and neonatal deaths
+In India, haemorrhage, sepsis, obstructed labour, PIH and unsafe abortions remain
+the biggest direct preventable medical causes for maternal deaths. However, the
+underlying factors or indirect causes or 'delays' in accessing healthcare during
+pregnancy, childbirth or thereafter are well recognized as contributing factors to
+many of the maternal and neonatal deaths, which may be in:
+1) Recognising danger signs and deciding to seek appropriate medical help for
+an obstetric emergency
+2) Reaching an appropriate obstetric facility
+3) Receiving adequate quality of care once a woman reaches the facility
+The 'three delays' model (Fig 3) is a useful tool to identify the points at which
+delays can occur in the management of obstetric complications and to design
+programmes to address these delays.
+The first two 'delays' relate directly to the issue of access to care, encompassing
+factors in the family and the community, including transportation. The third 'delay'
+Figure 3: The 'three delays' model
+Factors Affecting
+Utilization and outcome
+Socio-economic/Cultural Factors
+
+Phases of Delay
+
+Phase I :
+Decision to Seek Care
+
+Accessibility of Facilities
+
+Phase II:
+Identifying and Reaching
+Medical Facility
+
+Quality of Care
+
+Phase III:
+Receipt of Adequate and
+Appropriate Treatment
+
+Introduction
+
+7
+
+Maternal and Newborn Health Toolkit
+
+relates to factors in the health facility, including quality of care. Unless the three
+delays are addressed, no safe motherhood programme can succeed. In practice, it
+is crucial to address the third delay first, as it would be useless to facilitate access
+to a health facility if quality health care services are not available at the health
+facility.
+Socio-economic status of women and families, community awareness, birth
+preparedness, complication readiness, and good referral linkages are linked to the
+first and second delays. The third delay can be addressed only through the
+availability of good quality basic and emergency obstetric and neonatal services.
+Health managers and planners must assess provision of obstetric services in their
+respective areas. Once the situation has been analysed, the next step is to
+strengthen these facilities. This planning can be as follows:
+l
+
+As a first step, strengthening of large facilities which are already conducting
+deliveries should be taken up.
+
+l
+
+As a second step, identifying and strengthening sufficient number of facilities
+to ensure optimal geographical coverage.
+
+Through NRHM and RCH-II, various steps have been undertaken to address the
+delays. However, there is still a long way to go. The States which have been able to
+address delay three effectively have made substantial progress in reducing MMR.
+
+Benchmarks/Signal functions for quality MNH services
+Health facilities can be classified as Basic
+Emergency Obstetric Care (BEmOC) and
+Comprehensive Emergency Obstetric Care
+(CEmOC) based on the level of services
+provided. Table 1 lists the defined minimal
+'signal functions' that these levels of health
+facilities should provide. These are the key
+interventions for treating the vast majority
+of maternal complications and for
+resuscitation of the newborn after birth.
+The list of signal functions is not
+exhaustive but these functions serve as
+indicators of the level of care being
+provided.
+
+8
+
+Introduction
+
+Maternal and Newborn Health Toolkit
+
+Table 1: Defined minimal 'Signal Functions' that health facilities should provide
+BEmOC Services
+
+CEmOC Services
+
+1.
+2.
+
+Perform signal functions 1-7 (BEmOC
+Services), plus:
+8. Perform surgery (e.g, Caesarean
+section)
+9. Perform blood transfusion
+
+3.
+
+4.
+5.
+
+6.
+7.
+
+Administer parental antibiotics
+Administer uterotonic drugs (i.e. parental
+oxytocin)
+Administer parental anticonvulsants for
+pre-eclampsia and eclampsia (i.e.
+magnesium sulphate)
+Manual Removal of placenta
+Remove retained products (eg. Manual
+vacuum extraction, dilatation and
+curettage)
+Perform assisted vaginal delivery (eg.
+vacuum extraction, forceps delivery)
+Performs basic neonatal resuscitation
+(e.g. with bag and mask)
+
+A BEmOC facility is the one in which all functions 1-7 are performed.
+A CEmOC facility is one in which all functions 1-9 are performed.
+
+Designing, organizing and managing MNH services
+I. MCH centres by level of care
+Public Health facilities like the District Hospital (DH)/Sub-district Hospital
+(SDH)/Community Health Centre (CHC)/Primary Health Centre (PHC)/and Subdistrict Health Centre (SHC) are categorized depending on the levels (1, 2 and 3) of
+maternal and child health care and service delivery. Among these levels, some have
+been categorized as delivery points based on their performance and case load.
+
+Definitions4
+MCH Centres
+Level 3 – (Comprehensive Level-FRU): All FRU-CHC/SDH/DH/area
+hospitals/referral hospitals/tertiary hospitals where complications are managed
+including C-section and blood transfusion. Such an FRU would be equipped also
+with a Newborn Stabilization Unit (NBSU) at CHC/SDH/others or Special
+Newborn Care Unit (SNCU) at DH and above. A District Hospital irrespective of
+caseload has to be a Level 3 institution.
+
+4
+
+Operational guidelines on Maternal & Newborn Health , GoI, MoHFW 2010
+
+Introduction
+
+9
+
+Maternal and Newborn Health Toolkit
+
+Level 2 – (Basic Level): All 24 x 7 facilities (PHC/Non-FRU CHC/others)
+providing BEmOC services; conducting deliveries and management of medical
+complications not requiring surgery or blood transfusion and have either a NBCC
+or NBSU.
+Level 1 – All sub-centres and some PHCs which have not yet reached the next
+level of 24 x 7 PHC, deliveries are conducted by a skilled-birth attendant (SBA).
+An NBCC must be established in all such facilities.
+
+Delivery points
+Provision of service for delivery in a facility generally serves as an important
+indicator to assess whether the facility is operational or not. The concept of
+delivery point emerges from this presumption. Among the facilities designated as
+L1, L2 and L3 there are some facilities which are conducting deliveries above a
+minimum benchmark. These are designated as Delivery Points (benchmarks
+annexed). According to Government of India (GoI) mandate, these functional
+facilities should be the first to be strengthened for providing comprehensive
+reproductive maternal newborn and child health (RMNCH) services. Benchmarks
+for each level of facility are based on actual average number of deliveries being
+conducted per month.
+
+Criteria for establishing CEmOC and BEmOC services: Current scenario
+and recommendations
+Currently, the population coverage for BEmOC and CEmOC facilities in India varies
+from state to state and is unevenly distributed. High-focus districts have very few
+functional facilities and therefore poor coverage, whereas bigger cities or metros
+have better coverage.
+Health planners and managers should plan for operationalization of facilities,
+keeping in view both short- and long-term goals. Short-term planning should focus
+on making delivery points functional to provide comprehensive RMNCH services as
+defined for each level and ensuring adequate geographical coverage. This should be
+supported by a referral transport system that reaches the patient within 30 minutes
+of receiving a call and a health facility within the following 30 minutes.
+The long-term goal should focus on planning for operationalization of the defined
+number of CEmOC and BEmOC centres during the 12th Five Year Plan period as
+indicated in Table 2. These numbers are based on WHO recommendations of at
+least 10 maternity beds per 1000 pregnant women with 80 per cent bed
+occupancy and three days of stay. This norm has been translated into the number
+
+10
+
+Introduction
+
+Maternal and Newborn Health Toolkit
+
+of BEmOC/CEmOC facilities as required in India where an L2 delivery point is
+expected to conduct at least 10 deliveries per month and an L3 delivery point at
+least 20 deliveries per month (including C-Section).
+
+Table 2: Infrastructural requirement for development of centres within 12th
+Five Year Plan period
+Population Expected
+deliveries
+in one
+year
+
+Minimum
+no. of
+deliveries
+expected
+in private
+sector
+(30%)*
+
+Maximum
+expected
+no. of
+deliveries
+in public
+health
+facilities
+(70%)*
+
+Expected
+no. of
+deliveries
+per month
+(approx)
+
+Number of Number of Number of
+CEmOC
+BEmOC
+basic
+centres
+centers
+delivery
+(L3)
+(L2)
+centres
+with
+referral
+linkages
+(L1)
+
+6,900
+
+16,100
+
+1,350
+
+2 (50% ie 18 (40%
+675; 540 ie 540
+ND, 135 ND)
+CS)
+
+10 lakh
+
+23,000
+
+1,24,14,
+91,960
+(Census
+2011)
+
+28,554,315 8,566,295 19,988,020 1,665,668 2,482
+
+30 (10%
+ie 135)
+
+22,209
+(50% ie
+(40% ie
+832,834; 666,268
+666,268 ND)
+ND,
+166,567
+CS)
+
+37,250
+(10% ie,
+166,567)
+
+Expected number of normal deliveries in each facility per
+month, including deliveries among HIV positive mothers
+
+270
+
+30
+
+5
+
+Expected number of complications in each facility per
+month, including deliveries among HIV positive mothers
+
+70
+
+8
+
+0
+
+Expected number of CS in each facility per month
+
+67
+
+*Estimated by current trends.
+
+The model is suggestive and based on a long-term goal.
+States such as Kerala, Punjab and Gujarat, which have a larger proportion of
+deliveries in the private sector need to evolve differential strategies by addressing
+supply side to create demand for services in the public sector and shift some of
+these deliveries into that sector. However, planning for this long-term goal needs to
+be done well in advance and must be shared with the GoI.
+Similarly, states such Uttar Pradesh, Bihar, and Madhya Pradesh, which have high
+birth rates, will have to calculate their requirement for these centres based on the
+caseloads and number of maternity beds required.
+Introduction
+
+11
+
+Maternal and Newborn Health Toolkit
+
+Human Resources requirement and establishing these centers will also vary as per
+geographical needs (eg, sparsely distributed thin population in inaccessible and
+remote hilly areas).
+
+II. Differential strategies for inaccessible/remote hilly and
+tribal areas
+Tribal Areas: States should clearly map out remote and inaccessible areas located
+within the tribal areas and pockets, and closely monitor progress (physical,
+financial) on all health activities in these areas.
+Under NRHM, there is a provision to formulate specific plans and allocate
+additional resources to tribal areas of the country, which includes relaxed norms for
+development of health infrastructure, medical mobile unit services, and
+performance-based incentives to doctors and staff posted in such selected and
+notified tribal areas.
+
+Birth waiting homes
+In remote and tribal areas, with poor road connectivity and access to health
+facilities, pregnant women often have to be carried by palkis/carts/cots to the
+nearest road head. To improve access to health facilities, 'birth waiting homes' can
+be constructed in such areas within the compound of the health facility or in close
+proximity. Pregnant women can come and stay in these homes well before their
+expected date of delivery (EDD) and transferred to the facility once they go into
+labour. The pregnant woman may be provided all support and incentivized to move
+into these facilities at least a week before the EDD.
+Special and innovative transportation: In remote and inaccessible areas where
+there is no motorable road, special schemes and incentives need to be instituted for
+bringing pregnant women and sick neonates (by palkis, carts, etc) to the nearest
+road head that serves as a pickup point for referral transport.
+Suitable incentives to ANMs (SBAs): ANMs trained in SBA can be incentivized for
+attending home deliveries in pre-identified and notified villages in remote and
+inaccessible areas where it is difficult to bring a woman to the institution for
+delivery on account of geographical/climatic exigencies.
+Doorstep promotion of antenatal care and institutional delivery: In tribal areas,
+availability of ASHAs must be ensured to promote antenatal care and institutional
+delivery among pregnant women at their homes.
+12
+
+Introduction
+
+Maternal and Newborn Health Toolkit
+
+Community monitoring: Active participation of the community in implementation
+and monitoring of service delivery right up to the grassroot level can produce
+behaviour change in the local population towards timely decision making for
+seeking health services at different levels. This is one of the critical elements for
+achieving an optimal status of maternal and newborn health.
+
+Organizing maternal and newborn health services in
+a district
+Maternal health services in the public health sector, as explained earlier, are
+categorized into Levels 1,2 and 3 in accordance with the level of facility, specific
+HR, infrastructure, and service delivery criteria. Table 3 lists these criteria for the
+three levels.
+Table 3: Level of service delivery, service package and HR needs for MNH services
+Level 1 (SC/non
+24x7 PHC)
+
+Level 2 (24x7
+Level 3 (FRU
+PHC/non-FRU CHC) CHC/SDH/DH)
+
+l Normal delivery;
+
+l Normal delivery;
+
+l Normal delivery,
+
+initial management
+& referral in case of
+complications
+l Essential New Born
+Care
+
+BEmOC including
+signal functions and
+referral in case of
+complications
+requiring CEmOC
+l Care of the sick
+newborn and
+referral after
+stabilization
+l Management or
+referral of HIV
+positive mother and
+newborn
+
+CEmOC services
+including
+comprehensive signal
+functions,
+management of
+complications,
+C–section and referral
+of complications to
+tertiary level care
+where required.
+l Care of sick newborn
+including Kangroo
+Mother Care
+l Management of HIV
+positive mother and
+newborn
+
+Beds
+(Minimum)
+
+2–6
+
+6–30
+
+30 or more
+
+Geographic
+Area
+
+Cluster of 5–8 villages Sector or block
+
+Criterion
+
+Minimum 3 normal
+deliveries per month
+
+Basic Function
+
+Block or district
+
+Minimum 10 deliveries Minimum 20–50
+per month including
+deliveries per month
+management of
+including CS
+complications
+
+Introduction
+
+13
+
+Maternal and Newborn Health Toolkit
+
+14
+
+Level 1 (SC/non
+24x7 PHC)
+
+Level 2 (24x7
+Level 3 (FRU
+PHC/non-FRU CHC) CHC/SDH/DH)
+
+*Human
+Resource
+*The total HR
+requirement
+will also be
+calculated
+according to
+the case load.
+
+l 2 ANMs
+
+l 1–2 Medical Officers
+
+l 1 part-time female
+
+(on–call after OPD
+hours)
+l Minimum 4 staff
+nurses/ANMs each
+for labour room and
+maternity ward
+l 2 Lab Technicians
+(for round–the–clock
+service delivery)
+l Sweeper–3 for labour
+room (preferably
+female) and
+maternity ward HR
+for NBSU (see page
+40)
+
+Maternal
+Health
+Services
+
+l Identification and
+
+Introduction
+
+sweeper
+
+l Specialists
+
+including
+gynecologist/ EmOC,
+anesthetist/LSAS,
+pediatrician
+l Medical Officers
+l Staff nurse, cleaning
+staff, counsellor, lab
+technician
+l 1 certified sonologist
+(on call after routine
+hours)
+l HR for SNCU (see
+page 40)
+
+All in Level 1, plus the All in Level 2, plus the
+referral for danger
+following:
+following:
+signs
+l Comprehensive
+l Assisted vaginal
+l Pregnancy testing
+management of all
+deliveries
+obstetric
+l Antenatal care
+l Management of
+emergencies, eg,
+l Intranatal care
+complications other
+PIH/eclampsia,
+than those requiring
+n Normal deliveries
+sepsis, PPH, retained
+referral to L3
+by SBA
+placenta, shock,
+including
+blood
+(Partograph,
+obstructed labour,
+transfusion or
+AMTSL, etc)
+severe anemia
+surgery
+n Pre-referral
+l CS and other surgical
+l Episiotomy and
+management for
+interventions
+suturing
+obstetric
+l Blood bank/storage
+emergencies
+l Stabilization of
+center
+(Eclampsia, PPH,
+obstetric
+l
+Blood grouping and
+shock)
+emergencies and
+cross-matching
+referral
+to
+L3
+l Postnatal care–
+l Link ART/ART at DH
+wherever required
+24–48 hours stay
+post–delivery
+l Antenatal steroids for l PPTCT services
+preterm labour
+l Immediate newborn
+l Delivery of HIV
+care – drying,
+positive women
+l HIV screening
+warming, skin to skin l 48 hours stay postcontact
+delivery
+l Initiation of
+l Comprehensive
+Breastfeeding
+abortion care
+l Post-partum
+l Case management of
+contraceptive
+RTI/STI
+counseling
+l Antibiotics for preterm or PROM for
+prevention of sepsis
+of newborns
+
+Maternal and Newborn Health Toolkit
+
+Family
+Planning
+Services
+
+Level 1 (SC/non
+24x7 PHC)
+
+Level 2 (24x7
+PHC/non-FRU CHC)
+
+l Counseling and
+
+l Level 1, plus the
+
+provision of spacing
+methods including
+interval IUCD
+
+Level 3 (FRU
+CHC/SDH/DH)
+
+Level 2, plus the
+following:
+following:
+l Female sterilization
+l Laparoscopic
+including post-partum
+sterilization
+sterilization, male
+l PPIUCD insertion
+sterilization
+(conventional & NSV)
+
+Newborn Care NBCC
+NBSU
+SNCU
+l Essential newborn
+All those in Level 1,
+l All those in Level 2,
+care including
+plus the following:
+plus
+resuscitation
+l Care of sick newborn l Care of sick newborn
+l Zero day immunization
+n Identification and
+n Management of
+(OPV, BCG, Hep B; as
+Management of
+LBW newborns
+per GoI schedule), Inj.
+LBW infants >/=
+<1800 gm
+Vit. K
+1800 g with no
+l Care of normal
+other complications
+newborn :
+n Breastfeeding/
+n Phototherapy for
+n Management of all
+Newborn Care
+feeding support
+newborns with
+sick newborns
+hyperbilirubinemia
+(except those
+l Care of sick newborn
+requiring
+n Management of
+n Identification,
+mechanical
+newborn sepsis
+stabilization and
+ventilation and
+n Stabilization and
+initial management
+major surgical
+referral of sick
+of complications
+interventions)
+newborns and those
+(sepsis,
+n Follow-up of all
+with very low birth
+LBW/premature
+babies discharged
+weight
+babies, etc) before
+from the unit and
+referral and prompt
+high-risk newborns.
+referral of 'sick'
+newborn
+n Referral services
+Required
+Skills
+
+l SBA, IMNCI, NSSK,
+
+Laboratory
+Test
+
+l Hb, Urine for albumin
+
+IUCD
+
+& sugar, RDK for
+malaria, Urine for
+pregnancy test
+
+All in Level 1, plus the
+following:
+l BEmOC, Minilap,
+MTP, FIMNCI, NSV,
+Training for RTI/STI
+
+All in Level 2, plus the
+following:
+l EmOC, LSAS, FBNC,,
+PPIUCD,
+Laparoscopic
+sterilization & Training
+of MO and Lab Tech
+on Blood storage unit
+
+All in Level 1, plus the
+following:
+l CBC
+l Semen analysis
+l Blood grouping
+
+All in Level 2, plus the
+following:
+l Liver function test
+l Glucose tolerance test
+l Platelet count
+l Thyroid profile
+
+Introduction
+
+15
+
+Maternal and Newborn Health Toolkit
+
+Level 1 (SC/non
+24x7 PHC)
+Laboratory Test
+
+i.
+
+Level 2 (24x7
+Level 3 (FRU
+PHC/non-FRU CHC) CHC/SDH/DH)
+l Bleeding time,
+
+l Gram staining
+
+clotting time
+l Routine and
+microscopic
+examination of stool
+l Sputum for TB
+l P/S for MP
+l HIV screening
+l Hepatitis B/
+Australian Antigen
+l Blood grouping and
+RH typing, wet
+mount, RPR/VDRL,
+serum bilirubin for
+sick newborns
+
+l USG
+l KFT
+l Pap smear
+
+Some of the health facilities might be functioning at a lower level than the level
+designated for that facility. Such facilities have to ensure delivery of the
+services of one level lower than it has been designated. For example, if a CHC
+that has been designated to be functional as an FRU (MCH L3) is not able to
+deliver the desired services of this level then it has to ensure delivery of L2
+MCH services (24x7 PHC). Besides, the prescribed HR for RMNCH and Family
+Planning should be placed at the respective facilities as per their functional
+level. See details under table on HR.
+
+ii. The Ministry of Health and Family Welfare (MoOHFW), Government of India,
+has implemented various programmes for increasing access to quality RMNCH
+and family planning services in the country. To ensure that these services are
+accessed by the communities uniformly and appropriately, it is important that
+awareness be created about the availability of these services at the public
+sector health facilities. Towards this objective, a dedicated RMNCH counsellor
+is being placed at the public sector health facilities under NRHM. It is
+envisioned that the counsellor will play a key role in increasing awareness and
+generating demand for the various RMNCH services provided at the facilities.
+The counsellor is expected to ensure that all women, children and families
+coming to the health facilities are given appropriate information about the
+available RMNCH services at the facility.
+
+16
+
+Introduction
+
+Maternal and Newborn Health Toolkit
+
+Chapter 1
+
+Planning and Organizing MNH Services
+
+A
+
+ll facilities providing MNH services should have a mother-and-newborn-friendly
+environment. Dignity and safety (privacy and choice) of clients should be
+ensured. Staff deputed at such facilities should adhere to clinical
+protocols/standards of service delivery and ensure infection prevention measures.
+This section provides an outline for planning infrastructure, equipment, drugs and
+supplies, record keeping, reporting and monitoring. It is the responsibility of the
+facility in-charge and service providers to ensure that the institution and its
+premises remain clean and client-friendly. Health staff should be polite and
+courteous in behaviour; equipment has to be accessible and functional and subject
+to checks during every shift of staff duty; drugs and consumables to be made
+available 24x7; assured referral linkages have to be established; and daily rounds
+conducted by facility managers to identify gaps and bottlenecks and address these.
+A nodal officer should be designated at every institution for assuring quality of
+services. All staff including support staff should be oriented and trained on relevant
+protocols including infection prevention. Audit of sample prescriptions/case sheets
+should be a weekly exercise by faculty members or treating physicians to ensure
+rational treatment as per clinical standards. A robust grievance redressal system
+should also be put in place.
+Every facility must be Mother-and-baby-friendly. The critical steps for ensuring
+this are:
+l
+
+Respecting the right of every mother and baby to stay safe in the facility and
+with dignity
+
+l
+
+Designing the infrastructure for easy mobility and comfortable stay
+
+l
+
+Training the service providers for necessary behavioral and technical skills
+
+l
+
+Providing integrated maternal newborn and child health services in
+accordance with protocols with required competency
+
+Planning and Organizing MNH Services
+
+19
+
+Maternal and Newborn Health Toolkit
+
+l
+
+Practice of infection prevention and bio-medical waste management as per
+the guidelines
+
+l
+
+Establishing assured referral linkages
+
+l
+
+Monitoring quality of service delivery and establishing a process for
+improvement of quality
+
+l
+
+Ensuring functional grievance redressal system both for client and service
+providers
+
+l
+
+Assessing client satisfaction periodically
+
+l
+
+For smooth planning at each level of facility, the plan should take care of
+infrastructure, equipment, drugs and supplies, record keeping, reporting and
+monitoring.
+
+Infrastructure
+While planning for infrastructure, planners may face two situations: 1) to improve
+existing infrastructure; or 2) to create additional infrastructure particularly where
+bed occupancy is more than 70 per cent.
+
+Improving existing infrastructure:
+Although, it may not be always possible to ensure the recommended layouts and
+infrastructure within an existing facility, it is still essential to make the existing
+facility as mother- and baby-friendly as possible. Planning therefore cannot be
+based on a one-size-fits-all, and will differ from facility to facility as per the local
+situation. Some of the critical steps to follow are to:
+
+20
+
+l
+
+Identify the gaps by observing client flow and time taken for actual service
+delivery from the time clients report to the registration or emergency.
+
+l
+
+Plan to address gaps to improve service delivery and minimize the third delay.
+
+l
+
+Relocate/redesign/rearrange available area/rooms for optimal utilization, client
+safety, and comfort. (For how to optimize infrastructure and to understand the
+desirable flow of client and service delivery, refer to the plan for new MCH wing.)
+
+l
+
+Repair and refurbish facility with appropriate tiling, flooring and roofing.
+
+l
+
+Ensure privacy, create anterooms before aseptic zones such as LR, OT, obstetric
+ICU, SNCU, etc.
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+l
+
+Ensure availability of 24x7 running water supply, uninterrupted power supply
+(along with power back-up), and clean toilets (separate for male and female).
+
+l
+
+Attention should be given for improving the ambience of the premises, waiting
+area and other facilities for the clients.
+
+Creating new infrastructure
+To create new infrastructure, the criteria given below must be used:
+
+1. Functionality of the facility
+2. Delivery point
+3. Bed occupancy
+4. Services being delivered
+
+Planning and Organizing MNH Services
+
+21
+
+Maternal and Newborn Health Toolkit
+
+Table 4: Essential components for creating new infrastructure
+Essential
+components for
+creating new
+infrastructure
+
+Level 1
+
+Level 2
+
+Level 3
+
+Criteria delivery
+point & bed
+occupancy
+
+l Functioning as
+
+l Bed Occupancy:
+
+l Same as in Level 2
+
+Premises
+
+l Sign board with
+
+delivery point and
+increasing load of
+delivery
+
+facility name,
+which is visible
+from a distance.
+Wall writing/ glow
+sign can be the
+option, the board
+should have name
+of the institution,
+type of institution
+and NRHM and
+state logos
+l Board indicating
+routine functioning
+hours, names of
+ANM and other
+staff with their
+contact numbers
+l Direction boards
+leading to the
+facility
+l Should have
+boundary wall with
+a gate
+l Neat and clean
+outer surroundings,
+adequate signage
+l Emergency phone
+no. of ANM and
+vehicle drivers/call
+centre for transport
+l Adequate lighting
+l Bio-medical waste
+pits are constructed,
+but away from the
+water source
+
+22
+
+Planning and Organizing MNH Services
+
+>70%, increasing
+load of delivery and
+existing
+infrastructure has
+been optimally
+utilized
+Same as in Level 1,
+Same as in Level 2,
+plus the following:
+plus the following:
+l Controlled entry
+l Premises with
+and exit
+garden and green
+plantation
+l Approach road
+within the facility is l Clients have easy
+paved with
+access to
+interlocking blocks
+emergency
+l Garden
+l Signage in
+vernacular language
+l Covered drainage
+is displayed to
+l Leveled ground
+guide client to
+without water
+various
+logging.
+departments in the
+l Parking space for
+facility
+vehicles of staff and
+l Lawns, space for
+clients
+parking
+l Exclusive slots for
+l Canteen (may be
+parking of
+outsourced)
+ambulances/referral
+transport and
+driver's room
+l Covered porch
+where the
+ambulance can deboard the patient
+l Wheel-chair and
+patient stretcher are
+available at the
+entrance of the
+facility
+l Entrance has a
+ramp for easy
+movement of
+wheel-chair/
+stretcher
+
+Maternal and Newborn Health Toolkit
+
+Essential
+components for
+creating new
+infrastructure
+
+Level 1
+
+Level 2
+
+Waiting Area
+
+l Seating
+
+Same as in Level 2,
+Same as in Level 1,
+plus the following:
+plus the following:
+l Covered space,
+l
+Public address
+water cooler and
+system, LCD/
+drinking water
+Television for IEC
+l Display of Citizen
+l
+Clean and clientCharter, display of
+friendly gender
+IEC and EDL
+sensitive
+l Display of staff on
+washroom (may
+duty with timing
+be outsourced)
+l Directions to
+l
+Suggestion box
+various
+which is opened
+departments and
+on a regular basis
+room numbers
+l
+A board next to
+displayed clearly
+suggestion box
+l Functional toilets
+should display
+for staff, clients and
+suggestions
+patients
+received and
+action taken
+l
+Help desk/
+grievance
+redressal system
+l
+Token system and
+electronic display
+for high caseload
+facility
+
+arrangement for
+clients and
+attendants in
+proportion to client
+load
+l Display of doctors'
+names with days
+and duty rosters
+
+Registration
+Counter
+
+Level 3
+
+l Availability of
+
+Same as in Level 1,
+Same as in Level 2,
+register
+plus the following:
+plus the following:
+l Mother & Child
+l Availability of space l Should be located
+Protection (MCP)
+with adequate
+near OPD
+card and Safe
+furniture
+l Furnished room is
+Motherhood (SM)
+l Counter has a
+available
+booklet with referral
+central register,
+l Computerized
+slips
+OPD slip,
+Registration
+admission slip
+l Triage (segregation
+l Computerized
+of urgent and nonregistration for high
+urgent clients)
+caseload facilities
+l Issue of Token
+l Serves multiple
+System
+purposes like
+registration,
+assistance and
+inquiry counter
+
+Planning and Organizing MNH Services
+
+23
+
+Maternal and Newborn Health Toolkit
+
+Essential
+components for
+creating new
+infrastructure
+
+Level 1
+
+Level 2
+
+Level 3
+
+Emergency
+
+l Assured referral
+
+Same as in Level 1,
+plus the following:
+l Designated room
+with emergency
+drug tray, oxygen,
+suction facility,
+adult and neonatal
+resuscitation
+equipment, radiant
+warmer,
+consumables and
+disposables, display
+of resuscitation
+protocols, display of
+duty staff with
+timings
+
+Same as in Level 2,
+plus the following
+l Separate
+emergency facilities
+for maternity cases
+at DH
+l Casualty duty MO,
+emergency beds
+l Easy access to
+delivery room and
+OT
+l Provision for
+security guards and
+other support staff
+l Separate
+room/space for
+injection, dressing,
+etc
+
+after basic
+management
+
+OPD
+
+l Seating
+
+Same as in Level 1,
+Same as in Level 2,
+plus the following:
+arrangement for
+plus the following:
+staff and patient,
+l Antenatal/postnatal l Separate OPD for
+examining facility –
+clinic having
+maternity cases at
+examination table
+privacy,
+DH co-located with
+with foam mattress,
+examination table
+waiting area
+sheet and pillow,
+with foot step, hand l Dedicated ANC,
+screen/curtains for
+washing facility
+PNC and FP
+privacy
+l Drinking water
+counseling rooms
+l Display of working
+facility
+l Air Conditioner
+hours and duty
+l Display of
+l OPD
+roster of staff.
+resuscitation and
+attendants/ward
+l Display of technical
+protocols, display
+boy
+protocols
+of OPD timings,
+l Help desk
+duty roster of staff
+l Privacy for clients
+l Electronic display of
+with timings
+token number
+l Toilets
+
+Pharmacy
+
+l Essential medicines
+
+for antenatal,
+intranatal,
+postnatal, newborn
+& child health as
+per the level of the
+facility is required
+to be kept
+
+24
+
+Planning and Organizing MNH Services
+
+Same as in Level 1,
+plus the following:
+l Located near OPD
+l Area is adequate to
+accommodate 510% of the OPD
+clients
+
+Same as in Level 2
+
+Maternal and Newborn Health Toolkit
+
+Essential
+components for
+creating new
+infrastructure
+
+Level 1
+
+Level 2
+
+Level 3
+
+l EDL is displayed
+
+Pharmacy
+
+available including
+drugs for medical
+abortion,
+contraceptives
+including condoms
+l Cupboards, pigeonholes to keep
+tablets, bottles/
+envelops for
+medicine
+distribution
+
+Clinical
+Laboratory
+
+Clinical
+Laboratory
+
+l Material needed for
+
+Same as in Level 1,
+mandated lab test
+plus the following:
+at each level
+l Trained laboratory
+l Haemoglobinometer
+technicians
+(Sahilis kit) with
+l Lab should be
+reagents and lancet
+operational during
+l Strips for testing
+OPD hours and
+emergency lab
+urine albumin and
+facility available
+sugar
+after routine
+l Reagents such as
+working hours
+sulphuric acid,
+l Lab test reports
+acetic acid,
+Benedict solution.
+reach a centralized
+OPD counter
+l Specimen collection
+directly
+bottle (in case
+testing strips are
+l Lab is located near
+not available)
+OPD area and
+should have a toilet
+l Test-tubes, holder,
+nearby
+test-tube stand,
+match box, spirit
+l Lab should have
+lamp
+marble/stone top
+platform and wash
+l RDK for malaria
+basin with running
+testing
+water supply
+l Critical equipment
+– sequencing of the
+above red content
+
+Same as in Level 2,
+plus the following:
+l USG
+facility/outsourced
+should have a
+declaration
+displayed: sex
+determination of
+the foetus is not
+done at this facility
+l Autoanalyser
+
+l Semi Autoanalyzer
+
+Planning and Organizing MNH Services
+
+25
+
+Maternal and Newborn Health Toolkit
+
+Essential
+components for
+creating new
+infrastructure
+
+Level 1
+
+Labour Room
+
+l As per the number
+
+ANC /PNC Wards
+
+Level 3
+
+Same as in Level 1,
+of delivery tables
+plus the following:
+envisaged. Each
+l Size of LR as per
+delivery table and
+the case load and
+medicine trolley will
+number of Labor
+require at least
+tables, changing
+10x10 ft space
+area and buffer
+zone, utility room,
+l Windows with
+smoked glass, well
+attached hand
+lighted, draughtwashing area and
+free environment,
+toilet
+interior tiling of
+l Air conditioning
+walls and floor
+l NBCC with
+l Labor table (min 2)
+adequate number of
+with mackintosh,
+radiant warmer as
+Kellys pad and
+per case load
+buckets
+l Stepping stool for
+every labor table;
+light for conducting
+deliveries;
+l 6 trays as
+mentioned in the
+table
+l NBCC
+l Equipment for
+autoclave/
+sterilization
+l Wall clock
+
+Same as in Level 2,
+plus the following:
+l Stainless steel top
+labour table with
+foam mattress,
+sheet and pillow as
+per case load
+(Min 4)
+l Central supply of
+oxygen/oxygen
+concentrator and
+suction facility
+l Air conditioning,
+functional
+telephone
+connection,
+ultrasound
+machine, foetal
+monitor, pulse
+oxymetre, etc
+
+l Two beds
+
+Same as in Level 2,
+plus the following:
+l Separate ANC/PNC
+and post- operative
+wards, nursing
+stations with
+glasses, utility
+room, washrooms,
+doctors and nurses
+duty room, room for
+support staff,
+display of technical
+protocols and IEC
+material, small
+pantry, LCD/TV
+
+l Privacy
+l Foetoscope,
+
+newborn
+thermometer,
+weighing scale
+(adult), BP
+apparatus,
+disposable sterile
+syringe and
+needles, puncture
+proof box,
+consumables
+(cotton, gloves)
+l Safe drinking water
+l Wall clock
+
+26
+
+Level 2
+
+Planning and Organizing MNH Services
+
+Same as in Level 1,
+plus the following:
+l Adequate no of
+beds as per
+delivery load
+
+Maternal and Newborn Health Toolkit
+
+Essential
+components for
+creating new
+infrastructure
+
+Level 1
+
+Level 2
+
+Level 3
+
+OT
+
+----------
+
+Minor OT:
+l Stainless steel top
+adequately wide
+table, foot rest,
+shadow less lamp
+l Air conditioning,
+floor and wall
+tiling, slab with
+granite top, hand
+washing area with
+elbow operated
+handle
+l Cupboard, colourcoded bins and tub
+for 0.5% chlorine
+solution
+l Drug and dressing
+tray
+l NBCC
+
+Same as in Level 2,
+plus the following:
+l Major OT:
+l DH should have
+separate OBG and
+FPOT for
+sterilization
+l OT table
+(Hydraulic), NBCC,
+Boyle's apparatus,
+attached scrub
+area, separate
+routine and
+emergency tray,
+anaesthesia tray,
+sterilized
+equipment for each
+surgery, neonatal
+tray,
+l Drums for sterilized
+consumable like
+cotton, gauze, etc,
+receiving/preoperative area,
+changing area and
+buffer zone,
+attached recovery
+room with beds,
+doctors and nurses
+duty room, utility
+room, attached
+hand washing area
+
+Toilets
+
+l One toilet in or
+
+Same as in Level 1,
+Same as in Level 2
+plus the following:
+l Attached toilet with
+LR
+l Separate toilets for
+the clients visiting
+OPD and admitted
+patients
+l These should be
+proportionate to
+the client load
+l Cleaning staff is
+available round the
+clock
+
+near the labour
+room with running
+water and doorlatch
+
+Planning and Organizing MNH Services
+
+27
+
+Maternal and Newborn Health Toolkit
+
+Essential
+components for
+creating new
+infrastructure
+
+Level 1
+
+Level 2
+
+Level 3
+
+l All toilets have
+
+Toilets
+
+running water, area
+to wash hands,
+door-latch and
+good lighting
+l Training/meeting
+
+Other Rooms
+
+room where
+trainings,
+orientation,
+meetings are held
+l Duty rooms for
+doctors and nurses
+
+28
+
+Infection
+Prevention
+
+l Hand washing as
+
+Waste
+Management
+
+l Hub-cutter,
+
+per protocol
+l Use of disposable
+gloves, use of
+disinfectants, clean
+sheet, sterile
+scissor for cord
+cutting, sterilized
+cord ties, in facility
+– boiling of
+instruments and
+colour coded bins
+
+puncture proof
+boxes for needle
+disposal, deep
+burial of placenta
+
+Planning and Organizing MNH Services
+
+Same as in Level 2,
+plus the following:
+l Counselors' room
+l Store room – wall
+mounted cupboards
+for sterile gowns,
+leggings, gynae
+sheets and delivery
+trays, wall mounted
+cup boards for
+sterile drums,
+medicines
+
+Same as in Level 1,
+plus the following:
+l Autoclave, colour
+coded bins
+
+l Same as in Level 2
+
+Same as in Level 1,
+plus the following:
+l Deep burial of
+placenta and all
+blood and tissue
+ﬂuid stained
+
+Same as in Level 2,
+plus the following:
+l Arrangement for
+BMW management
+and disposal
+
+Maternal and Newborn Health Toolkit
+
+Maternity Wing in L3 Facility
+This section deals with organization of 'Maternity Wing' with minimum standards of
+care which should be observed in a facility. A Maternity Wing comprises:
+
+Delivery unit which includes:
+l
+
+Receiving area
+
+l
+
+Examination room
+
+l
+
+Pre-delivery room (1st stage area)
+
+l
+
+Delivery (Labour) room both septic and aseptic with NBCC (2nd–3rd stage)
+
+l
+
+Post-delivery observation room (4th stage area)
+
+Wards: Antenatal, Postnatal and Post-operative
+Receiving Area
+This is the place where all pregnant women and women in emergency situation are
+received. The pregnant woman's BP, weight, etc are noted, records and registers are
+filled and a case sheet prepared. Then she is examined in the Examination Room.
+Relevant registers and records must be kept in the receiving area.
+Any woman coming to the Receiving Area has to be quickly assessed to rule out
+acute emergencies, danger signs or a stage of full dilatation with imminent delivery.
+Initial/emergency management of such cases will be done in the Examination
+Room. Then the woman is sent to the appropriate area for further management.
+Figure 4: Flow of a client within the Maternity Wing
+Pregnant woman visits
+The facility
+Operation theater
+Examination room
+ANC clinic/
+Emergency room
+
+Antenatal ward
+
+First stage area
+
+Labour room
+(II + III Stage)
+
+IV stage area (2 hrs
+after delivery)
+
+Post-operative
+ward
+
+Postnatal ward
+
+Maternal and Newborn Health Toolkit
+
+Examination Room
+This is a place where adequate privacy with curtains between examination tables
+schedule be maintained. It is a well-lit room with examination tables and enough
+space for movement of the pregnant woman/patient and also the examining doctor.
+The room also has the following equipment and consumables for conducting
+general, abdominal and vaginal examination.
+
+Table 5: Examination Room client-flow and equipment
+Client-flow
+
+Equipment and accessories
+
+l Initial examination of all women who are
+
+1. Wheelchair and/or stretcher
+2. Examination table with foot step
+3. Foetoscope/Doppler
+4. Table and chair for doctor
+5. BP apparatus with stethoscope
+6. Thermometer
+7. Wall clock
+8. Adult weighing scale
+9. Measuring tape
+10. Emergency drug tray
+11. Hub cutter
+12. Puncture proof container
+13. Color coded bins
+14. Partograph
+15. Cetrimide swabs
+16. Disposable gloves
+17. Records / registers
+18. Refrigerator
+19. Utility gloves
+20. MCP card, Safe motherhood booklet
+21. IUCD Client Card
+22. Sterilized swabs and instruments
+23. Washbasin
+
+in labour or in any other routine/
+emergency situations, would be
+conducted here.
+l On the basis of her initial assessment, the
+woman would be transferred either to the
+ward or home, if she is in false labour.
+l If she has good uterine contractions but
+cervical dilation is less than 4 cm and
+she is not in the active phase of labour,
+she will be sent to Pre-delivery Waiting
+room for a close observation of the
+progress of labor.
+l She will be sent to the labour room if in
+active phase of labour i.e. cervical
+dilatation = or > 4 cms.
+l In complicated cases, requiring
+emergency management, treatment will
+be initiated there itself before transferring
+to obstetric ICU. If C- section is required,
+the woman will be sent to OT. Other
+cases, will be transferred as per the
+situation e.g. to Eclampsia Room or
+Septic Room or the Labour Ward.
+
+Pre-delivery observation room (1st stage area)
+After initial examination, the pregnant woman with good uterine contractions but
+cervical dilation still less than 4 cm that is not in active phase of labour will be sent
+to Pre-delivery room area for close observation. The woman should change into a
+clean gown.
+
+30
+
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+Table 6: Pre-delivery observation room criteria
+Pre-delivery observation room criteria
+
+Equipment and accessories
+
+l The number of beds for this area will
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+
+depend upon the delivery load of the
+facility.
+l She may be allowed to bring a birth
+companion (preferably a relative and
+certainly not ASHA nor MAMTA/
+YASHODA), for her emotional support.
+
+Foetoscope/Doppler
+BP apparatus with stethoscope
+Thermometer
+Wall clock
+Color coded bins
+Cetrimide swabs
+Disposable gloves
+Bed head tickets with attached
+partograph
+9. Utility gloves
+10. Washbasin
+11. IV stand
+12. Sterilized instruments
+
+Post-delivery observation room (4th stage area)
+Mother and baby must be observed for 2 hours after delivery before shifting to the
+ward. This area can be planned along side the Pre-delivery observation area.
+
+Delivery (Labour) room
+A pregnant woman will go to the Delivery/Labour room if she is in active phase of
+labour, i.e. cervical dilatation = or > than 4 cm. Essential services in Labour room:
+l
+
+Conducting normal delivery
+
+l
+
+Plotting partograph
+
+l
+
+Identifying and managing complications
+
+l
+
+AMTSL
+
+l
+
+ENBC including newborn resuscitation
+
+Planning and Organizing MNH Services
+
+31
+
+Maternal and Newborn Health Toolkit
+
+Table 7: Labour room equipment and accessories
+Labour room equipment and accessories
+Every Labour Room should have the
+following:
+1.
+
+Labour table with mattress, sheet,
+pillow (numbers as per case load),
+Macintosh, Foot-rest
+
+25. Coloured bins for bio medical waste
+management
+
+2.
+
+Brass V drape to collect blood and
+amniotic fluid
+
+26. Hub cutter
+
+3.
+
+Wall clock with seconds hand
+
+28. Plastic tubs for 0.5% Chlorine solution
+
+4.
+
+Wall mounted thermometer
+
+29. Intranatal protocols
+
+5.
+
+Suction apparatus
+
+30. Wheel chair/patient's trolley
+
+6.
+
+Equipment for adult resuscitation
+
+7.
+
+Equipment for neonatal resuscitation
+
+8.
+
+Delivery trolley
+
+9.
+
+IV drip stand
+
+31. 7 Trays: Delivery tray, Episiotomy tray,
+Medicine tray, Emergency drug tray,
+Baby tray, MVA tray, PPIUCD tray (see
+content below)
+
+10. Screen/Partition between two tables
+
+27. Puncture proof container
+
+32. Hand-washing area and toilet for the
+admitted clients
+
+11. Stool for birth companion
+
+33. Foeto-scope/Foetal Doppler
+
+12. Lamp – wall mounted or side
+
+34. Stethoscope,
+
+13. Autoclave
+
+35. Display of SBA quality protocols, and
+shadow less lamp.
+
+14. Autoclave drums for instruments, linen,
+gloves, cotton, gauge, threads sanitary
+pads
+a.
+
+Autoclaved delivery set for each
+delivery
+
+15. Refrigerator
+16. Sphygmanometer, adult and newborn
+thermometer and newborn weighing
+machine
+17. Consumables like gloves, apron, cotton,
+thread, gauze, sanitary napkins, catgut,
+IV drip sets, needle, cord clamp,
+medicines (injectable, oral and
+parenteral, leucoplast etc
+18. Pulse oxymeter
+19. Sterilizer
+20. Oxygen cylinder
+21. Oxygen concentrator
+22. Partograph
+23. Delivery kit for HIV positive women
+
+32
+
+24. Labelled plastic jars for drugs and
+injectables with date of expiry written
+on them against each drug
+
+Planning and Organizing MNH Services
+
+36. Mosquito Repellent
+
+Maternal and Newborn Health Toolkit
+
+Table 8: Trays to be kept in Labour room
+1.
+
+Delivery tray: Gloves, scissor, artery forceps, cord
+clamp, sponge holding forceps, urinary catheter,
+bowl for antiseptic lotion, gauze pieces and cotton
+swabs, speculum, sanitary pads, Kidney tray.
+
+2.
+
+Episiotomy tray: Inj. Xylocaine 2%, 10 ml
+disposable syringe with needle, episiotomy scissor,
+kidney tray, artery forceps, allis forceps, sponge
+holding forceps, toothed forceps, needle holder,
+needle (round body and cutting), chromic catgut
+no. 0, gauze pieces, cotton swabs, antiseptic lotion, thumb forceps, gloves.
+
+3.
+
+Baby tray: Two pre-warmed towels/sheets for wrapping the baby, cotton swabs,
+mucus extractor, bag & mask, sterilized thread for cord/cord clamp, nasogastric
+tube and gloves Inj. Vitamin K, needle and syringe. (Baby should be received in a
+pre-warmed towel. Do not use metallic tray.)
+
+4.
+
+Medicine tray*: Inj. Oxytocin (to be kept in fridge), Cap Ampicillin 500 mg, Tab
+Metronidazole 400 mg, Tab Paracetamol, Tab Ibuprofen, Tab B complex, IV
+fluids, Inj. Oxytocin 10 IU, Tab. Misoprostol 200 micrograms, Inj. Gentamycin,
+Vit K, Inj. Betamethason, Ringer lactate, Normal Saline, Inj. Hydrazaline,
+Nefidepin, Methyldopa, magnifying glass.
+(*-Nevirapin and other HIV drugs only for ICTC and ART Centres)
+
+5.
+
+Emergency drug tray:** Inj. Oxytocin (to be kept in fridge), Inj. Magsulf 50%,
+Inj. Calcium gluconate-10%, Inj. Dexamethasone, Inj. Ampicillin, Inj.
+Gentamicin, Inj. Metronidazole, Inj. Lignocaine-2%, Inj. Adrenaline, Inj.
+Hydrocortisone Succinate, Inj. Diazepam, Inj. Pheneramine maleate , Inj.
+Carboprost, Inj. Fortwin, Inj. Phenergan, Ringer lactate, normal saline,
+Betamexthazon Inj. Hydrazaline, Nefidepin, Methyldopa, IV sets with 16-gauge
+needle at least two, controlled suction catheter, mouth gag, IV Canula, vials for
+drug collection Ceftriaxone (3rd generation cephalosporins) - For L3 facility.
+(** – only for L2, L3 facilities)
+
+6.
+
+MVA/ EVA tray: Gloves, speculum, anterior vaginal wall retractor, posterior
+vaginal wall retractor, sponge holding forceps, MVA syringe and cannulas, MTP
+cannulas, small bowl of antiseptic lotion, sanitary pads, pads /cotton swabs,
+disposable syringe and needle, misoprostol tablet, sterlised gauze/pads, urinary
+catheter.
+
+7.
+
+PPIUCD tray***– PPIUCD Insertion Forceps, Cu IUCD 380A/ Cu IUCD 375 in a
+sterile package.
+(*** – only for L3 facilities with PPIUCD trained provider)
+
+Planning and Organizing MNH Services
+
+33
+
+Maternal and Newborn Health Toolkit
+
+Service area
+l
+
+Every LR should have a demarcated service area for the paper work (recording/
+reporting, etc) which should not be completely segregated from the patient
+areas, so that the staff on duty can quickly respond to any exigency or the
+requirements of the women in labour.
+
+l
+
+This area should not be used as a store for drugs, consumables, equipment, etc
+which can be kept in a separate store as replacement stock. List of
+consumables required for 100 deliveries is placed at Annexure- 9.
+
+l
+
+For smooth working of the Labour room, one labour table will require
+10x10 sqft of space; two labour tables will need 20x20 and so on. Every
+labour table should have a sleek vertical trolley with space for six trays.
+
+Newborn Care Corner
+This is MANDATORY for all Labour
+rooms and obstetric OTs of 'delivery
+points'.
+Essential care at birth
+l
+
+Resuscitation of newborn
+
+l
+
+Provision of warmth
+
+l
+
+Early initiation of breastfeeding
+
+l
+
+Weighing the neonate
+
+l
+
+Inspecting newborn for gross
+congenital anomalies
+
+l
+
+Every labour room and obstetric OT
+should have an NBCC, with a
+radiant warmer and a functional
+bag and mask of appropriate size
+
+l
+
+Room should be draught free
+
+Please note that every baby will not need care under a radiant warmer. Only when
+the following conditions are observed in the mother or baby, then the baby should
+be put under a radiant warmer for ENBC and, if required, given resuscitation:
+
+34
+
+l
+
+Meconium stained liquor and preterm labour
+
+l
+
+Baby not crying and limp/flaccid limbs/floppy baby
+
+l
+
+Or as per doctor's advice
+
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+Table 9: Equipment and accessories needed at NBCC
+Equipment and accessories needed at NBCC
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+
+Baby tray
+Paediatric stethoscope
+Baby scale
+Radiant warmer
+Self-inflating bag and mask–neonatal
+size (0 and 1)
+Oxygen hood (neonatal)
+Laryngoscope and Endotracheal
+intubation tubes
+Two set of pencil cell batteries (one is
+spare)
+
+9.
+
+Mucus extractor with suction tube and
+a foot-operated suction machine NG
+tubes
+10. Blankets
+11. Two clean and dry towels
+12. Feeding tubes
+13. Empty vials for collecting blood
+14. Alcohol handrub
+15. HLD/sterile gloves
+
+Table 10: Equipment and accessories needed at NBSU and SNCU (as per GoI
+Guidelines)
+NBSU
+
+SNCU
+
+Site
+
+FRU/CHC
+
+DH
+
+Space
+
+l The stabilization unit should be
+
+l Each newborn space shall
+
+located within or in close
+proximity of the maternity ward
+l Space of approximately 40-50
+sq ft per bed is needed, where
+four radiant warmers can be
+kept.
+l There should be provision of
+hand washing and containment
+of infection control
+
+contain a minimum of 100 sq ft
+(9.9 sq m) of clear floor space,
+excluding hand washing
+stations and columns. This
+100 sq ft per bed of space
+should be utilized as follows:
+l Baby care area: 50 sq ft per
+bed
+l General support and ancillary
+l Areas: 50 sq ft per bed
+
+l MO/Paediatrician trained in
+
+For a 12-bed unit (plus 4 beds for
+step-down area), the
+recommended dedicated staffing
+is:
+l Staff Nurses: 10
+l Pediatrician/ MO trained in
+SNCU: 3-4 (Pediatrician/MO
+and staff nurses trained in
+FBNC
+l Support Staff: 4, 1 LT (part
+time) and 1 DEO
+
+HR
+
+F-IMNCI/paediatrician
+l 1 dedicated nursing staff per
+shift. Total 4 dedicated staff
+nurses trained in F-IMNCI
+
+Planning and Organizing MNH Services
+
+35
+
+Maternal and Newborn Health Toolkit
+
+Site
+Services
+
+NBSU
+
+SNCU
+
+FRU/CHC
+
+DH
+
+l Care at birth
+
+l Care at birth, including
+
+l Provision of warmth
+
+resuscitation of asphyxiated
+newborns
+l Managing sick newborns
+(except those requiring
+mechanical ventilation and
+major surgical interventions)
+l Post-natal care
+l Follow-up of high risk newborns
+l Referral services
+l Immunization services
+
+l Resuscitation
+l Monitoring of vital signs
+l Initial care and stabilization of
+
+sick newborns
+l Care of low birth weight
+l Newborns not requiring
+
+intensive care
+l Breast feeding and feeding
+
+support
+l Referral services
+
+Note:
+
+Sister-in-charge of LR should be responsible for maintenance and functioning of all equipment in the LR and
+NBCC.
+l
+Every change of shift should ensure proper handing and taking over for equipment and is functionality.
+l
+Non-functional equipments should be notified immediately to OBG I/C and also facility I/C for
+replacement/repair.
+Space and dimension of LR will remain the same depending on the number of labour tables to be placed based on the
+case load.
+
+Table 11: Expected services to be provided at newborn care facilities
+Newborn Care Corner
+
+Stabilization Unit
+
+Special Newborn Care Unit
+
+Care at birth
+
+Care at birth
+
+Care at birth
+
+l
+
+Prevention of infection
+
+l
+
+Prevention of infection
+
+l
+
+Prevention of infection
+
+l
+
+Provision of warmth
+
+l
+
+Provision of warmth
+
+l
+
+Provision of warmth
+
+l
+
+Resuscitation
+
+l
+
+Resuscitation
+
+l
+
+Resuscitation
+
+l
+
+Early initiation of
+breastfeeding
+
+l
+
+Early initiation of
+breastfeeding
+
+l
+
+Early initiation of
+breastfeeding
+
+l
+
+Weighing the newborn
+
+l
+
+Weighing the newborn
+
+l
+
+Weighing the newborn
+
+Care of normal newborn
+l
+
+Breastfeeding/-feeding
+support
+
+Care of normal newborn
+l
+
+Care of sick newborn
+l
+
+36
+
+Identification and
+prompt referral of ‘at
+risk’ and ‘sick’ newborn
+
+Breastfeeding/-feeding
+support
+
+Care of normal newborn
+l
+
+Care of sick newborn
+l
+
+Management of low
+birth weight infants ≥
+1800 g with no other
+complications
+
+Planning and Organizing MNH Services
+
+Breastfeeding/-feeding
+support
+Care of sick newborn
+
+l
+
+Managing of low birth
+weight infants < 1800 g
+
+Maternal and Newborn Health Toolkit
+
+l
+
+Newborn Care Corner
+
+Stabilization Unit
+
+Care of normal newborn
+
+Care of normal newborn
+
+Breastfeeding/-feeding
+support
+
+l
+
+Care of sick newborn
+l
+
+Identification and
+prompt referral of ‘at
+risk’ and ‘sick’ newborn
+
+Breastfeeding/-feeding
+support
+
+Care of normal newborn
+l
+
+Care of sick newborn
+l
+
+Phototherapy for
+newborns with hyperbilirubinemia*
+
+Breastfeeding/-feeding
+support
+Care of sick newborn
+
+l
+
+l
+
+Management of newborn
+sepsis
+
+Managing all sick
+newborns (except those
+requiring mechanical
+ventilation and major
+surgical interventions)
+
+l
+
+Stabilization and referral l
+of sick newborns and
+those with very low birth
+weight (rooming in)
+l
+
+Follow-up of all babies
+discharged from the unit
+and high-risk newborns
+
+Referral services
+
+Referral services
+
+l
+
+Immunization services
+
+Special Newborn Care Unit
+
+l
+
+Immunization services
+
+Immunization services
+
+Immunization services
+
+* Availability of laboratory facilities testimate bilirubin levels is a prerequisite.
+
+Table 12: Newborn care
+Do's
+
+Don'ts
+
+l Always wash your hands before handling
+
+l Do not keep all babies as a routine under
+
+the baby
+l Rooming in of baby with the mother
+l Keep the baby warm
+l Take extra care to maintain baby's
+temperature in preterm and LBW baby
+l Keep the cord dry and clean
+l Breast fed the baby exclusively.
+l Early initiation of breast feeding is
+essential for a good reflex action
+l Any signs/ symptoms of complications
+must be referred and attended to by a
+doctor.
+l The care provider should observe every
+2 hours in the first 6 hours and every
+6 hours from 6 –24 hours after delivery
+l If the newborn is LBW then at least three
+additional visits should be ensured
+
+the radiant warmer
+l Do not delay breast feeding beyond half
+
+an hour as that may lead to rapid
+decrease in suckling reflex of the baby
+l Do not use prelacteals even water
+l Do not apply anything on the cord
+l Do not bathe the newborn for 24hrs after
+birth.
+l Do not forget to undertake routine
+checkup
+
+Planning and Organizing MNH Services
+
+37
+
+Maternal and Newborn Health Toolkit
+
+Human resources
+For quality service delivery with dignity and privacy to clients, an adequate number
+of competent HR is required for providing best possible care during pregnancy,
+delivery and postpartum period (see Table 13).
+Table 13: HR requirement based on deliveries/month for a maternity wing
+Criterion
+
+< 100 deliveries/
+month
+
+Human
+resource
+(calculated on
+basis of req.+
+off duty)
+
+l MO – 1-2 (avl.
+
+100 – 200
+deliveries/ month
+
+l MO – 4 (for
+during routine
+round-thehrs and on call
+clock duty)
+during
+l SN – 4
+emergency)
+l ANM – 4
+l ANM/SN – 4
+l LT – 2 (for
+l Sweeper – 3
+round-the-clock
+l DEO – 1
+service)
+Guard – 4
+l DEO – 1
+l Sweeper – 4
+
+Labour Ward
+
+l Guard – 4
+
+200 -500
+deliveries/ month
+
+500 deliveries &
+more/ month
+
+l OBG – 1
+
+l OBG – 3
+
+(Mandatory)
+l OBG/EmOC – 4
+
+(for round the
+clock service)
+l Anesth – 1
+
+l Guard – 4
+
+Planning and Organizing MNH Services
+
+l Anesth. – 1
+
+exclusively for
+maternity cases
+
+l LSAS – 4
+(Mandatory)
+exclusive for
+l Peads.– 1
+maternity cases
+l MO – 4
+l LSAS – 4 (for
+(trained in
+round-the-clock
+BEmOC,
+service)
+FIMNCI, NSSK)
+l Peads.– 1
+l MO & SN
+trained in
+l MO – 4
+PPIUCD
+(trained in
+BEmOC,
+l SN – 10
+FIMNCI, NSSK)
+l ANM – 6
+l MO & SN
+l LT – 4 (for
+trained in
+round-the-clock
+PPIUCD
+service)
+l SN – 8
+l 1 Certified
+l ANM – 4
+Sonologist (on
+l LT – 4 (for
+call after
+round-the-clock
+routine hours)
+service)
+l Sweeper – 4
+l Sweeper – 4
+(for round the
+(for round-theclock service)
+clock service)
+l DEO – 1
+l 1 Certified ultra
+l Guard – 4
+sonologist (on
+call after
+routine hours),
+Obg should be
+given training if
+ultra sonologist
+not available
+l DEO – 1
+
+38
+
+l EmOC – 4
+
+Criterion
+
+< 100 deliveries/
+month
+
+100 – 200
+deliveries/ month
+
+200 -500
+deliveries/ month
+
+500 deliveries &
+more/ month
+
+No. of
+delivery table
+
+2
+
+4
+
+6
+
+8
+
+No. of
+delivery tray
+
+4
+
+8
+
+16
+
+20
+
+Pre & post
+observation
+beds
+
+2
+
+Pre – 4 &
+Post – 4
+
+Pre – 8 &
+Post – 6
+
+Pre – 8 &
+Post – 8
+
+Other beds
+
+Nil
+
+1 Septic
+2 Eclampsia
+
+1 Septic
+2 Eclampsia
+5 Post – op beds
+
+2 septic
+4 Eclampsia
+10 Post – op beds
+
+Human
+resource
+
+l MO – No
+
+l MO – No
+
+l Specialists
+
+l Specialists
+
+ANC/PNC Ward
+
+Labour Ward
+
+Maternal and Newborn Health Toolkit
+
+additional
+requirement
+
+additional
+requirement
+
+l ANM/SN –
+
+l SN – 6
+
+l Sweeper – No
+
+l Sweeper – No
+
+additional
+requirement
+
+additional
+requirement
+
+l Guard – No
+
+l Guard – No
+
+additional
+requirement
+
+additional
+requirement
+
+(OBG/EmOC/An
+aesth./LSAS/Pa
+eds)- No
+additional
+requirement
+
+(OBG/EmOC/An
+esth./LSAS/Pea
+ds) – No
+additional
+requirement
+
+l SN – 8
+
+l SN – 8
+
+l Sweeper –2
+
+l Sweeper – 4
+
+l Guard – 4
+
+l Guard – 4
+
+l Nursing
+
+l Nursing
+
+ANC/PNC Ward
+
+orderly/Ward
+Boy – 4
+
+Beds in ANC
+& PNC
+
+10
+
+20
+
+40
+
+orderly/Ward
+Boy – 4
+
+50/100 bedded
+MCH Wing
+depending upon
+caseload and bed
+occupancy of the
+existing hospital
+more than 70%
+
+Note :
+l
+
+Utilization of DEO should be as per the case load and as per the discretion of hospital in-charge
+
+l
+
+DEO to do the documentation work related to MH training, MDR, MCTS, maintenance of case records
+
+l
+
+Number of delivery tray will depend on the daily case load
+
+l
+
+The above mentioned staff is exclusively for Maternity Wing
+
+Planning and Organizing MNH Services
+
+39
+
+Maternal and Newborn Health Toolkit
+
+General requirements for LR
+l
+
+Floor should be tiled, preferably anti-skid and white without any design on it
+
+l
+
+Walls should also be tiled up to a height of 6 ft
+
+l
+
+Remaining walls and ceiling should be painted white
+
+l
+
+There should be windows and ventilators with frosted glass panes
+
+l
+
+Windows to be covered with mesh to ward off flies, mosquitoes, insects
+
+l
+
+Provision of running water (24x7) in the LR and adjoining toilets. In case of
+restricted supply, an overhead tank should be set up with facility to pump-up
+the water
+
+l
+
+Washing area should be hands-free with elbow operated taps
+
+l
+
+Every LR should have a refrigerator for keeping drugs such as Inj. Oxytocin
+
+l
+
+Size of the LR and number of beds and delivery tables would depend upon the
+delivery case load of the facility
+
+l
+
+Maternity Wing must have a separate store where weekly/monthly stock of
+essential drugs and supplies are kept
+
+l
+
+In Level 3, LR should be centrally air conditioned with air handling unit
+
+l
+
+Alternatively, cross ventilation with exhaust is required if air conditioning is not
+present
+
+l
+
+If the unit is air conditioned, care must be taken to ensure newborn is protected
+from the cold and direct air flow not coming on to the NBCC
+
+Infection prevention in LR
+
+40
+
+l
+
+Demarcated area for keeping slippers for the hospital staff and relatives and
+slippers to be used for entering the labour/pre-labour room
+
+l
+
+Sterile gown to be given to patient going for delivery
+
+l
+
+Floor should be cleaned as per defined GoI protocols
+
+l
+
+Proper sterilization has to be ensured for gloves, instruments, linen etc needed
+for conducting a delivery. Standard procedures for disinfection and sterilization
+need to be followed as indicated in the annexure
+
+l
+
+Sodium hypochlorite solution/bleaching powder solution must be used to
+decontaminate the used gloves, instruments etc. After use the item should not
+be thrown on the floor or elsewhere
+
+l
+
+Disinfect the items in bleaching power solution followed by washing and
+autoclaving. After following the steps of decontamination then proceed further
+with the next step for sterilization
+
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+l
+
+Clean the floor and sinks with detergent (soapy water) and keep floor dry
+
+l
+
+Clean table top with Phenol/bleaching solution
+
+l
+
+Clean other surfaces like light shades, almirahs, lockers, trolley, etc with low
+level disinfectant Phenol (Carbolic Acid 2%)
+
+l
+
+Clean electronic monitors with 70% alcohol
+
+l
+
+In case of spillage of blood, body fluids on floor, absorb with newspaper
+(discard in yellow bin), soak with bleaching solution for 10 min and then mop
+
+l
+
+Discard placenta in yellow bins
+
+l
+
+Discard soiled linen in laundry basket and not on floor
+
+l
+
+Disinfect with bleaching solution followed by washing and autoclaving
+
+l
+
+Mop the floor every 3 hrs with disinfectant solution
+
+l
+
+Clean the labour table after every delivery
+
+l
+
+For protocols, see GoI protocol posters for DH to Medical College and Subcentre to PHC/Non FRU–CHC
+
+Table 14: Do's and Don'ts for Labor room
+Do's
+
+Don'ts
+
+l Equipment must be checked for its
+
+l Do not keep almirahs and metal cabinets
+
+functionality during change in shifts of
+nursing staff
+l Privacy and dignity of the woman to be
+ensured
+l Use sterilized instruments for every
+delivery
+l Each labour table must have a light
+source
+l Use plastic curtains between tables
+l LR should be draught free
+l 20% buffer stock of LR drugs must be
+available all the time
+l Temperature between 25-28 0 C must be
+maintained in LR. Hilly, cold areas will
+need warmers during winters
+l Injection Oxytocin should be kept in fridge
+(not freezer)
+l Practise infection prevention protocols
+l Initiation of breast feeding within half an
+hour
+
+in the LR
+l Do not burn coal in LR
+l Do not allow
+
+doctors/nurses and birth
+companion to enter LR without wearing
+gown, cap, slipper, mask
+l Do not put cloth curtains between labour
+tables as they gather dust
+l Do not allow people to enter labour room
+unnecessarily
+l Do not put pressure on the abdomen for
+accelerating labour/delivery
+l Do not give routine oxytocin IM or in drip
+for augmenting labour pains before
+delivery without indication
+l Do not conduct frequent P/V examination
+l Do not allow Dai, Mamta, ASHA, Yashoda
+conduct deliveries
+l Do not slap the baby if not crying
+l Do not keep the baby unwrapped
+
+Planning and Organizing MNH Services
+
+41
+
+Maternal and Newborn Health Toolkit
+
+10 Key steps to ensure smooth working in the LR
+1.
+
+Ensure that the 6 trays are kept arranged and available for use.
+
+2.
+
+Equipment needed in the LR are available, in good condition and
+functional – labour table, BP apparatus, stethoscope, foetoscope/
+Doppler, footstep, stool for companion, maintained partograph.
+
+3.
+
+Environment in the LR is conducive – cleanliness, temperature
+maintained, curtains, windows with intact panes, privacy and attached
+functional toilet with running water.
+
+4.
+
+NBCC with :
+
+5.
+
+a.
+
+Radiant warmer plugged in functional and switched on at least half
+an hour before the time of delivery.
+
+b.
+
+A pretested and functional newborn resuscitation bag and mask is
+kept ready on the shelf just below the radiant warmer.
+
+Suction apparatus:
+a.
+
+For Newborn: Dee Lees in the tray
+
+b.
+
+For mother: Foot-operated/electrical suction machine is functional
+along with disposable suction catheter
+
+6.
+
+Oxygen Cylinder: Filled, with key tied on it, new disposable tube is used
+every time oxygen is given; the oxygen flow is checked under water (in a
+bowl) before inserting the tube.
+
+7.
+
+Hand washing area has soap and running water, long handle tap which
+can be closed with elbow.
+
+8.
+
+Infection Prevention Practices observed; drums to store sterilized items
+such as gloves, instruments, linen, swabs and gauge pieces. Autoclave
+exclusive for LR available and functional; delivery instruments are
+wrapped in a sheet and autoclaved in enough numbers (1 set for each
+delivery); autoclaving is done at least twice a day (at the end of morning
+and evening shift); 0.5% chlorine solution prepared freshly every day
+and soiled items are first put into this before further treatment. Personal
+protective equipment is used while working in the LR.
+
+9.
+
+Waste disposal – Colour-coded bins are available; these are emptied at
+least once a day or as and when they are full.
+
+10. Records – Partograph, labour register, refer-in/refer-out registers are
+available and completed for each case.
+
+42
+
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+Antenatal and postnatal ward
+l
+
+The woman after delivery with the baby is shifted to PNC ward after 2 hours.
+
+l
+
+Ideally at a high volume Level-3 facility, there should be separate ANC and PNC
+wards. However, in some situations, ANC and PNC cases can be kept in the
+same ward if there are more numbers of ANC or PNC cases.
+
+l
+
+There should be adequate number of beds in PNC ward to ensure 48 hrs of
+stay after delivery.
+
+l
+
+Each ward should have provision for hand washing, drinking water and toilets.
+
+l
+
+Each bed should have a mattress, plastic sheet, a bed sheet and a mosquito
+net. A bedside locker, a stool and a bench should be made available for each
+bed.
+
+l
+
+Adequate cooling for extreme hot conditions and room warmers for cold
+weather should be made available.
+
+l
+
+The room should be well ventilated but without incoming direct draught of air,
+to prevent hypothermia of the newborn.
+
+l
+
+Each bed should have a bed number. Baby should be with the mother on the
+same bed. Babies must have identification tags.
+
+l
+
+Space between two beds should be at least 4 ft.
+
+l
+
+Clearance between the bed head and wall should be 1 ft (0.25 m) and between
+the side of a bed and wall about 2 ft.
+
+l
+
+The width of a dormitory or ward should be 20 ft.
+
+l
+
+Width of the hospital corridor should be 3 m to accommodate two passing
+trolleys.
+
+l
+
+Restricted entry must be ensured in the wards with provisioning of security
+guards.
+
+l
+
+Appropriate IEC material should be displayed in the wards.
+
+l
+
+Provision of TV and DVD player to show informative and educational films on
+breast feeding, KMC, exclusive breast feeding and complementary feeding.
+Short films on JSSK, family planning, how to take care of the new born and
+danger signs can be shown.
+
+l
+
+Proximity to LR, operation theatre, blood storage area and other supportive
+services is desirable.
+
+l
+
+Considering that each postnatal woman stays in the facility for 2 days on an
+average, the beds should be at least double the daily delivery load (1:2).
+
+l
+
+However, additional provision should be planned for the months with maximum
+case load.
+
+Planning and Organizing MNH Services
+
+43
+
+Maternal and Newborn Health Toolkit
+
+Nursing Station
+Being the nerve centre of the ward unit, it should be so located that the nurses on
+duty can keep watch over as many patients as possible and are able to access the
+farthest bed as quickly as possible. The nursing station should be 20x20 ft and have:
+l
+
+A large work table or counter in the open space with chairs/stools
+
+l
+
+A built-in drug cupboard to keep medicines, stationery, forms, etc
+
+l
+
+Attached bath and WC
+
+l
+
+Wash basin
+
+l
+
+A lockable cupboard to stock additional medicines
+
+l
+
+A notice board & Cabinet for keeping files
+
+l
+
+Telephone
+
+l
+
+Patients' bell board
+
+Treatment Room
+A treatment room is required for each ward for physical examination, dressing and
+other procedures which cannot be carried out conveniently at the bed side of the
+patient. The room should be equipped with an examination table, a dressing trolley,
+adequate light (a spot light) and cabinets. Hand washing facilities should preferably
+be provided inside the treatment room.
+
+Emergency Laboratory
+Every PNC ward should have an emergency laboratory. Equipment and reagents
+needed to conduct following tests:
+l
+
+Hb %
+
+l
+
+Bleeding Time/Clotting Time
+
+l
+
+Urine (albumin/sugar)
+
+l
+
+Blood grouping/typing
+
+l
+
+HIV testing
+
+l
+
+Peripheral smear for Malaria Parasite/Rapid Diagnostic Test
+
+Note: All other investigations to be carried out in the main laboratory
+
+44
+
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+Table 15: Eclampsia/Septic Room
+S.No. Inventory (Essential)
+
+Quantity (Minimum)
+
+1.
+
+Labour tables
+
+2 Table
+
+2.
+
+Oxygen supply/cylinder
+
+2
+
+3.
+
+Foetal Doppler
+
+1
+
+4.
+
+Suction Machine (Electric)
+
+1
+
+5.
+
+Foot Operated Suction Machine
+
+1
+
+6.
+
+Stethoscope+ BP instrument
+
+1
+
+7.
+
+Adult resuscitation kit
+
+1 set
+
+8.
+
+Neonatal resuscitation kit
+
+1 set
+
+9.
+
+Digital weighing machine
+
+1 adult and 1 new born
+
+10.
+
+Air conditioners (to be calculated as per the volume
+specifications for air conditioners)
+
+1-2
+
+11.
+
+Radiant warmers
+
+1
+
+12.
+
+Pulse oxymeter – with 2 adult probe and 1 neonatal
+probe
+
+1
+
+13.
+
+Delivery trays
+
+2
+
+14.
+
+Episiotomy trays
+
+2
+
+15.
+
+MVA tray
+
+1
+
+16.
+
+Adult Emergency Drug Tray
+
+1
+
+17.
+
+Newborn Emergency Drug Tray
+
+1
+
+18.
+
+Mackintosh
+
+2
+
+19.
+
+Kelly's Pad
+
+2
+
+20.
+
+Open Dustbin Buckets
+
+2
+
+21.
+
+Color Coded Bins
+
+1 set
+
+22.
+
+Needle Cutter
+
+1
+
+23.
+
+Wheel Chair
+
+1
+
+24.
+
+Wall Clock
+
+1
+
+25.
+
+Movable Shadow less Lamp
+
+1
+
+26.
+
+Dressing Drum – All sizes
+
+As per the requirement
+
+27.
+
+Baby Tray
+
+1
+
+28.
+
+Thermometer
+
+2
+
+29.
+
+Drapes and Linen
+
+As per the requirement
+
+30.
+
+Emergency Call Bell
+
+1
+
+Planning and Organizing MNH Services
+
+45
+
+Maternal and Newborn Health Toolkit
+
+Table 16: Eclampsia room
+
+46
+
+S.No. Inventory (Essential)
+
+Quantity (Minimum)
+
+1.
+
+Labour cots with side railing
+
+2
+
+2.
+
+Oxygen supply/cylinder
+
+2
+
+3.
+
+Pulse oxymeter – with 2 adult probe and 1 neonatal
+probe
+
+1
+
+4.
+
+Foetal Doppler
+
+1
+
+5.
+
+Suction Machine (Electric)
+
+1
+
+6.
+
+Foot Operated Suction Machine
+
+1
+
+7.
+
+Stethoscope+ BP instrument
+
+2
+
+8.
+
+Adult resuscitation kit
+
+1 set
+
+9.
+
+Neonatal resuscitation kit
+
+1 set
+
+10.
+
+Air conditioners (to be calculated as per the volume
+specifications for air conditioners)
+
+1-2
+
+11.
+
+Pulse oxymeter – with 2 adult probe and 1 neonatal
+probe
+
+2
+
+12.
+
+Delivery Trays
+
+2
+
+13.
+
+Episiotomy trays
+
+2
+
+14.
+
+Adult Emergency Drug Tray (including magnesium
+sulphate)
+
+1
+
+15.
+
+Newborn Emergency Drug Tray
+
+1
+
+16.
+
+Mackintosh
+
+2
+
+17.
+
+Kelly's Pad
+
+2
+
+18.
+
+Open Dustbin Buckets
+
+2
+
+19.
+
+Color Coded Bins
+
+1 sets
+
+20.
+
+Movable shadow less Lamp
+
+1
+
+21.
+
+Wall Clock
+
+1
+
+22.
+
+Torch
+
+1
+
+23.
+
+Nebulizer
+
+1
+
+24.
+
+Emergency Call Bell
+
+1
+
+25.
+
+Drapes and Linen
+
+As per requirement
+
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+RMNCH: Key components of MCH Wing
+Figure 5: RMNCH Wing Plan: Ground Floor and First Floor
+
+Planning and Organizing MNH Services
+
+47
+
+Maternal and Newborn Health Toolkit
+
+Figure 6: RMNCH – Ground Floor
+
+48
+
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+Figure 7: RMNCH – First Floor
+
+Planning and Organizing MNH Services
+
+49
+
+Maternal and Newborn Health Toolkit
+
+Figure 8: RMNCH – Second Floor
+
+50
+
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+Figure 9: RMNCH: Labor Room Plan
+
+Planning and Organizing MNH Services
+
+51
+
+Maternal and Newborn Health Toolkit
+
+Figure 10: RMNCH – OT Plan
+
+52
+
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+Figure 11: RMNCH – Ward Plan-I
+
+Planning and Organizing MNH Services
+
+53
+
+Maternal and Newborn Health Toolkit
+
+Figure 12: RMNCH – Ward Plan-II
+
+54
+
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+Blood storage units5
+As per GoI Guidelines and Amendments to Drug and Cosmetics Rules aided with
+support from the National Aids Control Organization (NACO), Blood storage units/
+Blood banks should be established at all CEmOC facilities.
+Every high volume L3 'delivery point' conducting CS should have BSU in the
+Maternity Wing to avoid delay in getting blood.
+
+Operation theatre
+Up to 15% of deliveries or other cases of complications of pregnancy, eg
+incomplete, inevitable, missed abortion, ectopic pregnancy, etc may need some sort
+of a surgical intervention; CEmOC facility must have functional OT Services.
+Although most facilities have an OT complex, placed below are some tips which the
+OT in-charge and facility manager has to keep in mind.
+For ensuring sterility and keeping the OT free of microorganisms and also to ensure
+smooth functioning, the operation theatre area can be divided into four well defined
+zones (Fig 13).
+
+5
+
+Guidelines for setting up Blood storage centres at FRU, MH division, DoHFW. GoI 2003
+
+Planning and Organizing MNH Services
+
+55
+
+Maternal and Newborn Health Toolkit
+
+Figure 13: Division of OT into Different Zones
+Protective
+
+Clean
+
+l Waiting area for relatives
+
+l Preoperative area
+
+l Buffer zone
+
+l Recovery room
+
+l Changing room
+
+l Sister's/Doctor's room
+
+l Pre-anaesthesia room
+
+l Anaesthesia store
+
+l Store room
+l Autoclave room
+l Trolley bay
+l Control area for electricity supply
+l Receiving/pre-operative area
+
+Sterile
+
+Disposal
+
+l OT
+
+l Sluice room
+
+l Attached Scrub and hand washing
+
+l Disposal corridor
+
+room/area
+l Anaesthesia room
+l Instrument sterilization and trolley area
+l NBCC
+l Exit bay
+
+l Janitor's closet
+
+Ensure
+l
+
+Restricted entry
+
+l
+
+Instruments sterilized by autoclaving
+
+l
+
+Separate set of instruments for each case
+
+l
+
+Access to OT through a 'Buffer Zone'
+
+l
+
+Proper occlusive clothing of OT personnel
+
+OT planning should keep the following things in mind:
+l
+
+It should be free from contamination and possible cross infection, protected
+from solar radiation, wind and dust.
+
+l
+
+Situated close to the labour room, post-operative area, blood bank, blood
+storage unit and CSSD.
+
+l
+
+Arrangements to be made for piped suction and supply of medical gases,
+electricity supply, heating, air-conditioning, ventilation and efficient lift service,
+if the theatres are located on upper floors.
+
+56
+
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+l
+
+Optimal floor size of an OT should be between 18 to 20 sq ft.
+
+l
+
+Complete tiling up to the ceiling must be done. Light coloured mosaic tiles
+could be used for the purpose for easy cleaning and washing.
+
+l
+
+Floor should be easily washable, impervious, stain resistant and moderately
+electro conductive. Conductive flooring avoids hazards of electrocution and
+explosion triggered by accumulated anaesthetic gases near the floor.
+
+l
+
+Doors should be single panel, sliding or double acting (can be opened from both
+sides) with a glass see-through panel. They must be hermetically sealed and at
+least 5 ft wide.
+
+l
+
+Windows should be 3 ft 4 in above the floor. The opening may be about 16%
+to 20% of the floor area.
+
+l
+
+Operation tables should be positioned on the floor plinth with pipes for
+anesthetic gases, oxygen, vacuum etc. emanating from the plinth.
+
+l
+
+Fire protection measures should be in place at strategic points (eg, a dry fire
+extinguisher should be on the wall in the OT).
+
+l
+
+OT should be centrally air-conditioned with air handling unit.
+
+l
+
+Alternatively cross ventilation with exhaust is required if air conditioning not
+present.
+
+l
+
+Glare free natural light is also of particular advantage in an OT.
+
+l
+
+All electrical switches should be 1.5 meters above the floor.
+
+l
+
+Isolation circuits should be provided for appliances connected to patients.
+
+l
+
+All OTs should be connected to the emergency electric generator.
+
+Strict quality control measures must be taken in OT:
+l
+
+Microbiological sample should be taken randomly at 2 month intervals by Settle
+plate method.
+
+l
+
+Random microbiological sampling to be done by settle plate /Air sampling
+method following construction/renovation work or any infectious outbreak.
+
+l
+
+Any colony of Fungus/ Staph. aureus needs to be reported. If culture is found
+positive for these, servicing of air handling unit and /or AC duct recommended.
+
+l
+
+Clean the floor and sinks with detergent (soap water) and keep floor dry.
+
+l
+
+Clean table tops and other surfaces like light shades, almirahs, lockers, trolley,
+etc with low level disinfectant Phenol (Carbolic acid 2%).
+
+l
+
+Clean electric monitors with 70% alcohol.
+
+l
+
+In case of spillage of blood, body fluids on floor, absorb with newspaper
+
+Planning and Organizing MNH Services
+
+57
+
+Maternal and Newborn Health Toolkit
+
+(discard in yellow bin), soak with bleaching solution for 10 minutes and then
+mop.
+l
+
+Discard waste and gloves in proper bins and not on floor.
+
+l
+
+Discard soiled linen in laundry basket and not on floor.
+
+l
+
+Disinfect these items with bleaching solution followed by washing and
+autoclaving.
+
+l
+
+Mop the floor every 3 hours with disinfectant solution.
+
+Table 17: Do's and Don'ts for Operation theatres
+Do's
+
+Don'ts
+
+l Operating room must be dust-proof and
+
+l Overhead beam and loose cables/pipes on
+
+moisture proof
+
+the floor
+
+l A separate FP OT must be planned
+
+l Extension boards on the floor in an OT
+
+l Only essential furniture and equipment to
+
+l Unnecessary entry of personnel in OT
+
+be used for surgeries should be allowed
+inside the OT
+l Cupboards for instruments and electrical
+
+switches should be operated from outside
+the OT
+
+l Staff entering OT without wearing proper
+
+protective attire
+
+General services required for the Maternity Wing
+(A) Housekeeping, cleaning, dietary and laundry services
+a.
+
+Areas of daily cleaning and periodic cleaning should be identified and work
+schedule of the cleaners prepared accordingly.
+
+b.
+
+Standard cleaning practices and adequate and timely supply of cleaning
+materials should be ensured.
+
+c.
+
+There should be arrangements for disposal of biomedical and other wastes,
+which should be in accordance with the national and state regulations.
+
+d.
+
+The beds in the wards should have clean linen at all times. Bed sheets must
+always be changed before a new patient is put on a bed.
+
+e.
+
+Uninterrupted water supply and clean toilet facilities. If necessary, this can
+be outsourced.
+
+58
+
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+f.
+
+All facilities should have sufficient bed-sheets (number of beds x 3) pillow
+covers, blankets, towels, etc to ensure that the linen is changed at least every
+alternate day. Blankets should be washed at least once in a fortnight.
+Depending upon the in-patient load of the facility, the laundry services can be
+outsourced.
+
+g.
+
+Kitchen should easily be accessible from outside along with vehicular
+accessibility.
+
+h.
+
+A separate room for dietician and special diet. (Provision for those who need
+special diet in case of high BP/Diabetes, etc.).
+
+i.
+
+Kitchen is located away from OT so that the noise and cooking odours do not
+cause any inconvenience to the patients, but should involve the shortest
+possible time in delivering food to the wards.
+
+j.
+
+Clean utility room measuring 100–120 sq ft is used for clean storage, eg,
+drugs, intravenous sets/solutions, CSSD articles, packing dressings, treatment
+trolleys/trays for minor procedures. Bulk linen and cleaning materials could
+also be stocked here.
+
+k.
+
+Janitor room is in each ward for keeping mops, brooms, cleaning material
+and buckets. It should have a large sink for cleaning buckets and other
+equipment with adequate water supply.
+
+l.
+
+Adequate round-the-clock water supply should be available. Approximately
+300 litre of water is required per bed.
+
+m.
+
+Avoid water storage inside the wards/LR as spillage leads to slippery floors
+and provides potential sites for mosquito harboring.
+
+n.
+
+Hospital laundry should be provided with necessary facilities for drying,
+ironing and storage of soiled and cleaned linens.
+
+o.
+
+Sterilization service is needed both in OT and LR. It needs sterilizers,
+autoclave, autoclave drums and disinfectant solutions and powders.
+
+(B) Electricity and power backup
+a.
+
+All the areas in the facility should be appropriately lit according to the
+purpose to be served.
+
+b.
+
+Use CFLs which are environment-friendly.
+
+c.
+
+There should be industry switch for portable X-ray in facilities with high
+patient load and one each of 15 amp and 5 amp for every two beds.
+
+d.
+
+In case of interrupted power supply, back-up arrangements should be made,
+e.g. inverter, solar panels, genset (strength as per number of beds in facility).
+Planning and Organizing MNH Services
+
+59
+
+Maternal and Newborn Health Toolkit
+
+e.
+
+Priority areas for electricity back-up are LR, OT (major/minor), sick newborn
+care unit and cold chain room.
+
+f.
+
+Ward, corridors, toilets should be adequately lit.
+
+(C) Telecommunication
+a.
+
+The facility should have a telephone connection.
+
+b.
+
+A public telephone booth can be
+outsourced for the clients, family
+members, and visitors.
+
+c.
+
+PA system and microphone in duty
+station of maternity wing, LR and OT,
+and speaker in the waiting area.
+
+d.
+
+Dedicated phone line for LR.
+
+e.
+
+Computer, net connectivity and data
+entry operator to manage records in
+Maternity Wing. (Resources available in
+SNCU and NRC can be utilized.)
+
+(D) Good practices in the Maternity Wing
+
+60
+
+a.
+
+Identify a Maternity Wing in-charge. This should be backed by issuing an
+administrative order.
+
+b.
+
+The Maternity Wing in-charge shall be responsible for preparing a duty roster
+so as to provide 24x7 cover.
+
+c.
+
+Maternity Wing staff should not be transferred to other areas.
+
+d.
+
+Display board should have name of the doctors on duty/call with their mobile
+numbers.
+
+e.
+
+If the drugs and the other consumables are under lock and key the handing
+over of the key should be mandatory along with the stock position between
+shifts.
+
+f.
+
+The duty roster should be displayed either outside of the LR or staff duty
+room.
+
+g.
+
+LR checklist should be maintained by the nurses during every change of
+shift.
+
+Planning and Organizing MNH Services
+
+Maternal and Newborn Health Toolkit
+
+Chapter 2
+
+Infection Prevention
+
+Steps for ensuring infection prevention
+
+F
+
+or Maternity Wing, all staff including Grade III & IV staff should be given
+comprehensive orientation on infection prevention practices. The facility incharge should ensure the availability of all necessary training equipment, etc.
+Infection prevention practices are based on the following principles:
+l
+
+Every person (patient or healthcare worker) is considered infectious.
+
+l
+
+Every person is considered at risk of infection.
+
+l
+
+Hand washing is the most practical procedure to prevent spread of infection.
+
+l
+
+Gloves are worn on both hands before touching broken skin, mucous
+membranes, blood or other body fluids, and before performing an invasive
+procedure.
+
+l
+
+Protective barriers such as goggles, face masks, aprons, etc. are worn.
+
+l
+
+Antiseptic agents are used to clean the skin or mucous membranes before
+certain procedures, or for cleaning wounds.
+
+l
+
+All healthcare workers and facility staff follow safe work practices (eg, not
+recapping or bending needles, properly processing instruments, and suturing
+with blunt needles when appropriate).
+
+l
+
+The sites for providing care and examination of patients are cleaned regularly
+and waste is properly disposed.
+
+l
+
+Colour coded bins are available as per norms and requirement.
+
+In a facility, successful implementation of infection prevention system is
+dependent on:
+l
+
+Knowledge and skills of service providers including Grade III & IV staff
+
+l
+
+Availability of consumables and equipment
+
+l
+
+Adherence to the protocols
+Infection Prevention
+
+63
+
+Maternal and Newborn Health Toolkit
+
+l
+
+Segregation of waste
+
+l
+
+Transportation and disposal of waste
+
+Infection prevention practices
+The following should be in place at all facilities where maternal and newborn care
+is provided.
+
+a. Hand washing
+This is the most practical
+procedure to prevent spread of
+infection. Hands should be
+washed thoroughly with soap and
+water:
+l
+
+Before and after examining a
+patient/client
+
+l
+
+Before putting on gloves
+
+l
+
+After contact with blood or other body fluids, or soiled instruments
+
+l
+
+After removing gloves
+
+b. Daily cleaning
+l
+
+After each delivery, clean table top with Phenol/ bleaching solution.
+
+l
+
+Clean floor and sinks with detergent (soap water) and keep floor dry.
+
+l
+
+Clean table tops and others surfaces such as light shades, almirahs, lockers,
+trolley, etc with low-level disinfectant Phenol (carbolic acid 2%).
+
+l
+
+Clean electrical monitors with 70% alcohol.
+
+l
+
+In case of spillage of blood, body fluids on floor, absorb with newspaper
+(discard in yellow bin), soak with bleaching solution for 10 min and then mop.
+
+c. Safe handling of sharps
+Hypodermic (hollow bore) needles cause the most injuries to healthcare workers at
+all levels. The following safety guidelines should be followed when handling sharp
+instruments such as needles and syringes:
+l
+
+64
+
+Sharp instruments should never be passed from one hand directly to another
+person's hand.
+
+Infection Prevention
+
+Maternal and Newborn Health Toolkit
+
+l
+
+A needle holder should be used when suturing; the needle should never be held
+with the fingers.
+
+l
+
+After use, needles and syringes should be decontaminated by flushing them
+with a 0.5% chlorine solution three times.
+
+l
+
+Needles must be destroyed immediately using hub-cutter.
+
+l
+
+Sharps should be disposed immediately in a puncture-resistant container.
+Needles should not be recapped, bent, broken, or disassembled before disposal.
+
+l
+
+In case of needle stick injuries (used needle), please follow the Post Exposure
+Prophylaxis Protocol (PEP) for prevention of HIV.
+
+d. Wearing sterile gloves
+Gloves are the most important physical barrier that prevents the spread of infection.
+However, it is important to note that they do not replace hand washing. Gloves
+should be worn in the following situations:
+l
+
+When there is a reasonable chance of
+hand contact with broken skin, mucous
+membranes, blood, or other body fluids.
+
+l
+
+While performing an invasive
+procedure.
+
+l
+
+While handling soiled instruments or
+contaminated waste items, or when
+touching contaminated surfaces.
+
+l
+
+Sterile gloves should be worn without touching non-sterile surfaces.
+
+e. Instrument processing
+Soiled instruments, used surgical gloves, and other reusable items can transmit
+disease if infection prevention procedures are not properly followed. These
+procedures include the following:
+l
+
+Decontamination makes inanimate objects safer to handle before cleaning and
+involves soaking soiled items in 0.5% chlorine solution for 10 minutes and
+wiping soiled surfaces such as examination tables with a 0.5% chlorine
+solution.
+
+l
+
+Cleaning: After instruments and other reusable items have been
+decontaminated, they need to be cleaned to remove visible dirt and debris,
+including blood and body fluids. Cleaning is the most effective way to reduce
+Infection Prevention
+
+65
+
+Maternal and Newborn Health Toolkit
+
+the number of microorganisms on soiled instruments and equipment.
+l
+
+Sterilization destroys all microorganisms, including bacterial endospores, which
+are present on instruments or equipment. Instruments, surgical gloves, and
+other items that come in contact with the blood stream or other sterile tissue
+should be sterilized. Sterilization can be achieved using an autoclave, dry heat,
+or a chemical.
+
+l
+
+High-Level Disinfection (HLD) destroys all microorganisms except some
+bacterial endospores on instruments or objects. It is the only acceptable
+alternative to sterilization and can be achieved by boiling, steaming, or soaking
+items in a chemical solution.
+
+Sterilized and HLD items must be stored in a clean, dry area. Sterile packs and
+containers should be dated and rotated, using a “first in, first out” approach.
+Wrapped packages that remain dry may be used up to one week, and wrapped
+packages sealed in plastic up to one month. All autoclaved and wrapped
+instruments should have a tag which will indicate the status of sterilization after
+autoclaving.
+
+Waste disposal
+
+66
+
+l
+
+General cleaning of hospitals and clinics,
+including floors, walls, equipment, tables,
+and other surfaces.
+
+l
+
+Most waste (eg, paper, trash, food, boxes)
+at health centers and hospitals is not
+contaminated and poses no risk of
+infection to people who handle it.
+
+l
+
+Some waste, however, is contaminated and, if not disposed properly, can cause
+infection.
+
+l
+
+Contaminated waste must therefore be disposed separately from noncontaminated waste.
+
+l
+
+Hospital waste should be segregated at source in colour-coded waste bins as
+per guidelines.
+
+l
+
+Each facility must have housekeeping and waste management protocols
+depending upon the caseload, waste generated, available HR, and facility of
+waste disposal.
+
+l
+
+Staff in the facility must be aware of infection prevention practices and
+protocols.
+Infection Prevention
+
+Maternal and Newborn Health Toolkit
+
+Chapter 3
+
+Capacity Development
+
+C
+
+ontinuous updating of skills and knowledge of staff is mandatory for ensuring
+provision of quality services. For this purpose, Standard Treatment Protocols
+must be displayed in the LR as a reminder and job aide. The different training at
+various levels are listed below:
+Table 18: Training requirements
+SC /Level 1
+
+PHC /Level 2
+
+FRU/Level 3
+
+ANM trained in:
+
+l SBA Trained SN/ANM
+
+l SBA Trained SN/ANM
+
+l
+
+SBA
+
+l MO trained in BEmOC
+
+l MO trained in LSAS
+
+l
+
+NSSK
+
+l MO trained in MTP
+
+l
+
+IUCD insertion
+
+l MO trained in
+
+l
+
+Contraceptive update
+
+l
+
+HBNC
+
+l MO trained in NSV
+
+l
+
+RTI/STI
+
+l MO/SN/ANM trained in
+
+l
+
+IMEP
+
+Minilap/
+
+PPS
+
+IUCD insertion
+
+l
+
+IMNCI
+
+l MO/SN/LT/ANM trained
+
+l
+
+NSSK
+
+in RTI/STI/HIV screening
+
+l
+
+Immunization
+
+l FIMNCI
+l NSSK
+l MO/SN trained in PPTCT
+
+l MO trained in EmOC
+l MO trained in MTP
+l All MOs working in
+
+maternity should be
+BEmOC trained
+l MO/SN/LT/ANM trained
+
+in RTI/STI/HIV screening
+Gynecologist/Surgeons
+trained in lap.
+sterilization
+l MO trained in
+
+minilap/
+
+PPS
+l MO trained in NSV
+l MO/SN trained in
+
+PPIUCD insertion
+l MO/SN/ ANM trained in
+
+IUCD insertion
+l MO/SN trained in PPTCT
+
+Capacity Development
+
+69
+
+Maternal and Newborn Health Toolkit
+
+MoHFW has developed skill based in-service trainings for various healthcare
+providers (See Table 19).
+
+Table 19: Capacity development in MNH
+Standard trainings in Maternal & Newborn health
+
+70
+
+Type
+
+Trainees
+
+Trainers
+
+Duration
+
+Training site
+
+SBA
+
+ANM,
+LHV, SN
+
+Gynaecologist,
+Paed, Nurses,
+ANM tutors
+
+21 days
+
+DH and select
+institutions
+
+BEmOC
+
+MO
+
+Gynaecologist
+Pediatrician
+
+10 days
+
+Medical college
+and identified
+DH
+
+CEmOC
+
+MO
+
+Gynaecologist
+Paediatrician
+
+16 weeks
+
+Medical college
+and identified
+DH
+
+LSAS
+
+MO
+
+Anesthetist
+
+18 weeks
+
+Medical college
+and identified
+DH
+
+MTP
+
+MO
+
+Gynaecologist
+
+2 weeks
+(extendable to
+3) and 25
+mandatory
+cases
+
+Medical College
+and identified
+DH
+
+NSSK
+
+ANM, SN, MO
+
+MO,
+Pediatrician
+
+2 days
+
+SDH, CHC, DH
+
+IMNCI
+
+ANM, LHV,
+AWW
+
+MO, LHV,
+ANMTC faculty
+
+8 days
+
+PHC, CHC,
+SDH, DH
+
+FIMNCI
+
+SN, MO of
+24x7
+PHC/CHC/DH
+and
+Paediatrician
+
+Paediatrician,
+Faculty of
+Community
+Medicine
+department
+
+11 days
+
+Medical College
+
+IMNCI plus
+(ASHA module
+6 & 7)
+
+ASHA
+
+ASHA facilitator
+
+20 days (5days
+x 4 times)
+
+PHC, CHC,
+SDH
+
+FBNC
+
+Paediatrician,
+MO and SN of
+SNCU
+
+Paediatrician
+(neonatologist)
+
+4 days
+
+SNCU (DH)
+
+Blood storage
+centre
+
+MOs and Lab
+Technicians
+
+Blood bank
+3 days
+officer and other
+staff
+
+Capacity Development
+
+At blood bank
+
+Maternal and Newborn Health Toolkit
+
+Table 19: Capacity development in MNH...continued
+
+Standard trainings in Maternal & Newborn health
+Type
+
+Trainees
+
+Trainers
+
+Duration
+
+Training site
+
+IUCD insertion
+
+ANM, LHV, SN,
+MOs
+
+Gynaecologist/
+Master Trainers
+
+6 days
+
+DH, SIHFW/DTC
+
+PPIUCD
+Insertion
+
+Gynaecologist/
+MO/SN
+
+Gynaecologist
+
+3 days
+
+Medical College/
+DH
+
+Laparoscopic
+Tubal Ligation
+
+Gynaecologist
+and surgeons
+
+Certified master
+trainer in
+laparoscopic
+sterilization
+
+12 days
+
+Medical college
+
+Tubal Ligation
+(Conventional/
+Minilap)
+
+MO
+
+Certified master
+trainer in
+minilap
+
+12 days
+
+Medical college
+and identified
+DH
+
+NSV
+
+MO
+
+Certified NSV
+trainers
+
+5 days
+
+Medical college
+
+RTI/STI
+
+ANM, LHV, SN,
+MO, Lab tech
+
+Gynaecologist/
+Dermatologists
+
+2 days
+
+Identified DH
+
+PPTCT
+
+MO/SN/Lab
+Technicians and
+Counsellors
+
+Staff from
+Medical Colleges
+and AIDS
+Control Societies
+
+Initial training: 5
+days
+Refresher
+training: 2 days
+
+Medical colleges
+and identified
+DH and other
+suitable sites
+
+The training site for most skill-based trainings is either the Medical College or the
+District Hospital. Hence, it is essential that they too routinely practice the training
+protocols. To ensure this, the training site has to be accredited as per norms.
+
+Skills lab
+A Skills Lab serves as a prototype demonstration and learning area for healthcare
+providers. Simulation-based learning in Skills Labs is a concept that enables to
+refine skills of services providers though frequent practice. These Labs will also
+enable in institutionalizing the use of Standard Operating Procedures (SOPs) so that
+they become a part of routine practice. The Skills Labs will have an edge over other
+didactic learning methods by providing the opportunity for repetitive skills practice,
+simulating clinical variations in a controlled environment.
+
+Capacity Development
+
+71
+
+Maternal and Newborn Health Toolkit
+
+Based at each district level, the labs are equipped with a number of skills stations
+as per the skills requirements at various levels and as listed in the recommended
+client practice under various training programmes. The Labs are open 24x7 for the
+use of MOs, staff nurses, ANMs, LHVs and other supervisory staff. Each Skills Lab
+has a number of skills stations for specific skills that include:
+1. Managing complications
+2. Antenatal care
+3. Intra-natal care
+4. Family Planning
+5. Documentation
+6. Counseling
+7. Newborn care
+8. Infection prevention (IMEP)
+(See complete list placed at Annexure 8).
+
+72
+
+Capacity Development
+
+Maternal and Newborn Health Toolkit
+
+Chapter 4
+
+Reporting and Recording System
+
+T
+
+o capture MNH services, each facility must maintain the following records in
+form of registers, log books, case records, etc.
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+
+Admission Register
+Labour room Register
+Antenatal/postnatal Register
+MTP Register
+Interval & PPIUCD Register
+OT Register
+FP Register
+Maternal Death Records & Registers
+
+9. Lab Register
+10. Referral in/Referral Out Register
+11. MCP Card
+12. Admission Sheets/ Bead Head
+Tickets
+13. Discharge Slip
+14. Referral slip
+15. Partograph (samples annexed)
+
+Registers in OPD/PPOT/MW may be specified separately.
+
+I. Health information system needs to be
+established at each facility to:
+Enable case-based tracking
+Assess the coverage of services within the catchment area
+l Compare input vs output of a particular service
+l
+
+l
+
+The MCP card initiated by the GoI is a recording tool that attempts to capture first
+hand information by a service provider. Other recording formats such as ANC
+register, VHND formats, PNC registers and LR registers have yet to be standardized.
+These registers should ideally be feeding into the reporting formats. The Mother and
+Child Tracking system enables tracking of each pregnant woman and child for their
+ANCs and immunization. It is also a feedback to ANMs, ASHAs and others to
+ensure that each pregnant woman receives her ANC and PNC services in time and
+children their immunization. An online module for name-based tracking has been
+developed and integrated with the HMIS web portal. The reference date for starting
+this system is all new pregnancies registered from December 1, 2009 onwards at
+the first point of contact of the pregnant mother with the health facility/provider,
+and all children born on or after December 1, 2009. All pregnancies, regardless of
+place of service delivery, need to be captured in this.
+Reporting and Recording System
+
+75
+
+Maternal and Newborn Health Toolkit
+
+Table 20: Records to be maintained & output indicators calculated periodically
+Records to be maintained
+Level 1
+
+Level 2
+
+Level 3
+
+l Counter foil of MCP card
+
+Level 1, plus the following:
+l LR sterilization
+l Referral in-referral out
+Register
+l Stock register
+l MTP Register & other
+records
+l FP service delivery Register
+l Lab Register
+l USG Register + Form F
+l Minor OT Register
+l (Admissions will be
+captured in the facility
+admission registers)
+l Handing over-taking over
+
+Level 2, plus the
+following:
+l Admission register
+l OT register
+l OT sterilization
+register
+l Blood transfusion
+register
+l RTI/STI register
+l PPTCT register
+l FP service delivery
+register, including
+PPIUCD
+l Maternal death/ infant
+death
+record/register
+
+l Antenatal Register or MCH Register
+l LR Register (includes 1st PNC)
+l Out-referral Register
+l Case sheet/ Bead Head Ticket-cum-
+
+Partograph
+l Eligible Couple Register
+l IUCD Insertion & Removal Registers
+l Counterfoil of IUCD Client Card
+l Discharge Slip
+l Birth Certificate
+l Line listing of Maternal deaths/Infant
+
+deaths reported from the area
+l Line listing of severely anemic
+
+pregnant women
+
+Reports to be generated
+Level 1
+
+Level 2
+
+Level 3
+
+l % of women registered
+
+As in Level 1, plus the
+following:
+l % women with
+complications (APH, PIH,
+malaria, diabetes,
+Eclampsia, PPH) out of total
+registered
+l % women with HIV positive
+out of total registered
+l Proportion of complicated
+cases managed
+l % of samples collected from
+Labour room showing
+significant contamination
+l Proportion of out-referrals
+l No. of MTPs in 1st trimester
+l % of pregnant women
+screened for HIV
+l Distribution of maternal
+deaths as per cause
+l Proportion of PPS against
+total sterilizations
+l Dash board indicators for
+PPTCT to be reviewed where
+appropriate
+
+As in Level 2, plus the following:
+l C-section rate
+l Case fatality rate in SNCU
+l Case fatality rate for obstetric
+complication
+l % of samples collected from OT
+showing significant
+contamination
+l % of HIV positive women
+followed up for Nevirapine
+l PPTCT protocol counseled for
+the HIV positive mother and
+informed choices availed by the
+mother as per the protocol
+(NVP, Elective CS, Breast
+feeding, etc)
+l % C-section given blood
+transfusion
+l Proportion of 2nd trimester
+MTP
+l In-referral and out-referral rate
+l % PPIUCD inserted against
+total IUCD
+l Proportion of PPIUCD
+insertions against the number
+of deliveries
+l Dash board indicators for
+PPTCT to be reviewed where
+appropriate
+
+against expected
+pregnancies
+l % women registered in 1st
+trimester of pregnancy out
+of total registered
+l % women who received 4
+ANC checkups out of total
+registered
+l % women with severe
+anaemia out of total
+registered
+l % of still birth (fresh and
+macerated) out of total live
+births
+l % of newborns required
+resuscitation out of total live
+births
+l % IUCD inserted against
+ELA
+l Dash board indicators for
+PPTCT to be reviewed
+where appropriate
+
+76
+
+Reporting and Recording System
+
+LEFT SIDE
+
+RIGHT SIDE
+
+National Ambulance Service (NAS)
+National Ambulance Service (NAS)
+
+National Ambulance Service (NAS)
+National
+Ambulance Service (NAS)
+
+Entitlements
+
+:102/108 (Toll Free)
+
+Free for pregnant women and
+sick newborns
+“Add others entitlements”
+
+:102/108 (Toll Free)
+“ (as applicable)”
+
+A joint Initiative of MOHFW, Govt of India and State of......
+
+“ (as applicable)”
+
+REAR SIDE
+
+FRONT
+
+National Ambulance Service (NAS)
+National
+Ambulance Service (NAS)
+Entitlements
+
+Free for pregnant women and sick newborns
+“Add others entitlements”
+
+:102/108 (Toll Free)
+“ (as applicable)”
+
+ECNALUBMA
+
+Maternal and Newborn Health Toolkit
+
+Chapter 5
+
+Referral Transport
+
+A
+
+n effective perinatal referral transport service is critical for preventing maternal
+deaths in India. It enables a pregnant woman and her newborn needing
+emergency care to reach an adequately resourced facility safely and well in time
+and condition that provides them a fair chance for survival and to receive
+appropriate care.
+At present, there are a number of systems for emergency or referral transport
+services operating in rural India, with varying modes of operation and catering to
+different situations. It is important that every model of referral transport provides a
+minimum acceptable level of services at an optimal cost. The states must plan for
+an appropriate mix of ambulances with basic and advanced life support, patient
+transport systems based on epidemiological conditions, geographical conditions,
+and actual case load. Every state must ensure adequate coverage by basic
+ambulances catering to all parts of the districts.
+GoI has a mandate to establish a network of basic patient-care transportation
+ambulances whose objective would be to reach beneficiaries in rural areas within
+30 minutes of receiving a call. Under NRHM, states are provided financial
+assistance for establishing emergency response services and patient transport
+ambulances. States have the flexibility to transport pregnant mothers and sick
+newborns using any of the different models available, including those implemented
+as public-private partnership models. It is up to the states how they establish the
+necessary linkages between home and health facility, between different levels of
+health facilities, and for drop-back home for pregnant women before and after
+delivery and sick neonates. These services are to be provided free of cost as
+envisioned under the Janani Shishu Suraksha Karyakaram (JSSK) launched on
+June 1, 2011.
+
+Key Steps in referral transport
+l
+
+Referral transport to be linked with a centralized 24x7 call centre having a
+universal toll free number either district-wise or state-wise as required.
+
+Referral Transport
+
+79
+
+Maternal and Newborn Health Toolkit
+
+l
+
+Vehicles to be GPS fitted for equitable geographical distribution and effective
+network and utilization.
+
+l
+
+A prudent mix of basic level ambulances and emergency response vehicles to
+be established with focus on adequate coverage by basic-level ambulances.
+
+l
+
+Free referral transport to be ensured for all pregnant women and sick neonates
+accessing public health facilities.
+
+l
+
+Response time for the ambulance to reach the beneficiary should be within 30
+min and the woman should reach the health facility within the next 30 min.
+
+l
+
+Rigorous and regular monitoring of use of vehicles to be done.
+
+l
+
+Universal access to referral transport throughout the state, including transport
+to and from difficult and hard to reach areas, to be ensured.
+
+Steps to be taken for ensuring assured referral transport
+l
+
+During the 1st ANC, the toll free number called for ambulance must be
+recorded in the MCP card, and the beneficiary and her attendants informed
+about it.
+
+l
+
+All referral vehicles must have information on the functional Delivery Points
+(DPs) such as PHCs, CHCs, SDH, etc to avoid any delay in seeking treatment.
+
+National ambulance services
+With the fund support of NRHM, States have introduced various models of referral
+transport services in the country e.g. Mahatari express in Chhattisgarh, Janani
+Express in Odisha/MP, Samajvadi Seva in UP, Haryana Swasthya Vahan Sewa in
+Haryana, EMRI models in different States like Andhra Pradesh & Uttarakhand,
+Mamta Vahan in Jharkhand etc. However it is apparent that there has been poor
+access and utilisation of these referral vehicles, across the States. This may be due
+to several factors like lack of uniformity in terms of a single call number, type of
+vehicles, color coding, design of vehicle, and inadequate IEC etc.
+Hence a policy decision has been taken by GOI which states, a standardized
+display on the patient transport vehicle/ambulances funded under NRHM. It has
+been named as “National Ambulance Service”, which is simple, apt and
+understandable across the country without any barrier to the language. Uniformity
+in terms of name, design, colour and some key conditionalities have been worked
+out and have been shared with the States.
+
+80
+
+Referral Transport
+
+RIGHT SIDE
+
+National Ambulance Service (NAS)
+National
+Ambulance Service (NAS)
+
+:102/108 (Toll Free)
+“ (as applicable)”
+
+A joint Initiative of MOHFW, Govt of India and State of......
+
+LEFT SIDE (To be in Regional language/Hindi, as applicable)
+
+National Ambulance Service (NAS)
+National
+Ambulance Service (NAS)
+Entitlements
+
+:102/108 (Toll Free)
+
+Free for pregnant women and
+sick newborns
+“Add others entitlements”
+
+“ (as applicable)”
+
+Referral Transport
+
+81
+
+REAR SIDE
+National Ambulance Service (NAS)
+National
+Ambulance Service (NAS)
+Entitlements
+
+Free for pregnant women and sick newborns
+“Add others entitlements”
+
+:102/108 (Toll Free)
+“ (as applicable)”
+
+FRONT
+
+ECNALUBMA
+TOP
+
+82
+
+Referral Transport
+
+Maternal and Newborn Health Toolkit
+
+Chapter 6
+
+Quality Assurance
+
+Importance of improving quality of health care needs no emphasis. Experience has
+shown that improved quality has a positive impact on clients' willingness to accept
+and effectively use services.
+
+Ensuring quality
+l
+
+Quality of care is ensured by adhering to professional standards
+
+l
+
+Standardized processes and procedures are followed to deliver services
+
+l
+
+Improving the service quality by focusing on identified gaps
+
+l
+
+Continuously review resolving of identified problems
+
+Critical steps for ensuring Quality Assurance
+l
+
+Adhering to and practicing established and standard technical protocols
+
+l
+
+Continuous handholding and supportive supervision
+
+l
+
+Ensuring IMEP practices
+
+l
+
+Prescription audits
+
+l
+
+Regular interaction with clients
+
+l
+
+Putting in place grievance redressal mechanisms
+
+l
+
+Maternal Death Review at both facility and community level to ensure that
+corrective steps are taken to fill systemic gaps, if any
+
+l
+
+Convening regular meetings of the district and state quality assurance
+committees.
+
+Quality Assurance
+
+85
+
+Maternal and Newborn Health Toolkit
+
+Regular review at state and district level is critical for quality outcome of any
+programme. It is therefore suggested that the state programme officers review
+programmes every month, and the Principal Secretary/Mission Director every three
+months. At the district level, the District CMO/District Programme Officer should
+review implementation of programmes every month.
+The state and district programme officers must undertake field visits with checklists
+before each review to understand field reality and subsequent corrective actions.
+The checklist should contain both managerial and technical aspects including
+critical quality issues. Simple bulleted points of action to be taken at different levels
+should be drawn up within 48 hrs of every review meeting and the action taken
+should be reviewed by the controlling officers and supervisors.
+
+86
+
+Quality Assurance
+
+41
+
+42
+
+43
+
+44
+
+Fundal
+Lie/
+Foetal
+Feotal
+height presentation Movement heart
+(Normal/ rate per
+minute
+reduced
+absent)
+45
+
+46
+
+47
+
+PV, If Complication, Treatment
+done if any, specify provided for
+complication
+
+Abdominal examination
+
+ANC 3
+
+48
+
+Date of
+visit
+
+49
+50
+
+Gestational Weigh
+t (in
+age in
+Kg)
+weeks
+
+ANC 4
+
+51
+
+BP
+
+52
+
+Hb
+
+53
+
+Urine
+examination
+
+Maternal and Newborn Health Toolkit
+
+1) ANC Register...continued
+
+Annexure 4
+
+97
+
+98
+
+Annexure 4
+
+54
+
+55
+
+56
+
+57
+
+58
+
+Abdominal examination
+
+59
+
+60
+
+61
+62
+
+63
+
+64
+
+65
+66
+
+67
+
+68
+
+69
+
+70
+
+71
+
+No. Compr Complic Treatment Referred Admitted, Remarks,
+TT 1/ TT 2 Any
+Booste Date other of IFA ehensi ations, provided
+out,
+if any
+reason
+r Date
+ve
+for
+reason and place
+investi tablet
+if any,
+Fundal Lie/
+Feotal Foetal PV, Complic
+and
+gation, given counse specify complicati
+height presen Movem heart
+If ations,
+pls
+lling
+on
+place
+tation
+ent(
+rate don if any,
+specify
+provide
+Normal/ per
+e specify
+d (y/n)
+reduced minute
+absent)
+
+ANC 4
+
+Maternal and Newborn Health Toolkit
+
+1) ANC Register...continued
+
+Maternal and Newborn Health Toolkit
+
+Monthly abstract - ANC register
+1
+
+Total No. of cases registered
+
+2
+
+No of ANC registered at 1st Trimester
+
+3
+
+No. ANC completed 4 checkup
+
+4
+
+No. received TT1
+
+5
+
+No. received TT2/Booster
+
+6
+
+No. provided IFA tablets
+
+7
+
+Management of complications
+
+No. identified
+
+No. managed
+
+No. of anaemia cases
+No. of severe anaemia cases
+No. of hypertensive cases
+No. of cases with haemorrhage < 20 weeks
+No. of cases with haemorrhage >20 weeks
+No. of cases with any other complications
+8
+
+Total no. of cases referred in
+
+9
+
+Total no. of cases referred out
+
+Annexure 4
+
+99
+
+100
+
+Admission
+No.
+
+2
+
+S.
+No.
+
+1
+
+Annexure 4
+
+3
+
+4
+
+Whether
+Date and
+refered in
+time of
+from other admission
+facility,
+indicate
+name of the
+facility
+
+5
+
+MCTS
+No.
+
+6
+
+Name
+
+7
+
+Age
+
+8
+
+W/o or
+D/0
+
+Identification details
+
+9
+
+Address
+
+10
+
+Birth
+Compani
+on (Y/N)
+
+11
+
+GPLA
+
+12
+
+13
+
+Any
+Complicati
+idenitified on during
+Complicat previous
+ion during pregnancy,
+ANC,
+specify
+specify
+
+Present obstertic history
+
+Maternal and Newborn Health Toolkit
+
+2) Labour room register
+
+Outcome
+(LB/Still
+birth/
+Abortion)
+
+15
+
+Date and
+time of
+delivery
+
+14
+
+16
+
+17
+
+Gestation
+Delivery
+age in
+conducted by
+weeks at (write name
+the time of
+and
+delivery
+designation)
+
+18
+
+Type of
+delivery :
+normal /
+assisted
+(specify)/
+LSCS/others
+
+19
+20
+
+Any
+Indication for
+Medical/surgica
+the
+l Interventions
+intervention
+(e.g Injectable
+drugs, ARM
+etc) given
+Specify
+
+Pregnancy outcome
+
+21
+
+22
+
+Idenfication Sex (M/F)
+tag no
+
+23
+
+Weight
+(in
+grams)
+
+Maternal and Newborn Health Toolkit
+
+2) Labour room register...continued
+
+Annexure 4
+
+101
+
+102
+
+Annexure 4
+
+24
+
+25
+
+26
+
+27
+
+28
+
+29
+
+30
+
+31
+
+32
+
+33
+
+34
+
+35
+
+36
+
+If any
+PPTCT
+Date
+PPIUCD
+If
+In case Remarks,
+Death
+congeni
+drugs
+and inserted (if referred, of the of death, if any
+- tal
+given (Yes/ time of applicable) reason mother please
+Did the
+Birth anomaly No/ Not transfer
+Did Essential
+Time of
+and
+or new specify
+the Newborn initiation of doses: , specify applicable) to post
+baby cry
+place for born cause
+Breastfeeding
+immediately baby
+Care
+natal
+referral,
+pl
+after birth? require (ENBC)
+ward
+along
+specify
+resusci provided
+with
+tation? : (Y/N)
+time of
+(Y/N)
+referral
+
+Post natal care of the baby
+
+Maternal and Newborn Health Toolkit
+
+2) Labour room register...continued
+
+Maternal and Newborn Health Toolkit
+
+Monthly abstract - Labour Room register
+1
+
+Total no. of deliveries
+
+1a
+
+Normal
+
+1b
+
+Assisted
+
+1c
+
+C- Section
+
+2
+
+Total no. of Abortions
+
+3
+
+No. of Still Births
+
+4
+
+No. of live births
+
+5
+
+No. of deliveries less than 37 weeks
+
+6
+
+No. of Low Birth Weight Babies (<2500 gms.)
+
+7
+
+No. of babies resuscitated
+
+8
+
+No. of babies born with congenital anomalies
+
+9
+
+No. of PPIUCD insertions
+
+10
+
+Total no. of complicated cases identified
+during labour
+
+Identified
+
+Managed
+
+Deaths
+
+Maternal
+Hemarrheage
+Infection
+Eclampsia
+Others
+Neonatal
+Hypothermia
+Sepsis
+Asphyxia
+Any other complications
+11
+
+Referral
+
+In referral
+
+Out referral
+
+No. of Referrals
+
+Annexure 4
+
+103
+
+Maternal and Newborn Health Toolkit
+
+104
+
+12
+11
+10
+9
+8
+7
+6
+5
+4
+2
+1
+
+3
+
+Blood Temper
+Pressure ature
+MCTS No.
+S.
+No.
+
+Name
+
+Age
+
+W/o or
+D/O
+
+Address
+
+Indicate
+the no. of
+visit
+(eg.PNC1 PNC4)
+
+Hb
+
+Pulse
+Rate
+
+Mother
+
+BreastsSoft/
+Engorged
+
+3) PNC Register: To be maintained for PNC visits. This register is to be
+kept at PHC and above. Below PHC, the village wise register needs to be
+maintained.
+
+Annexure 4
+
+13
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+20
+
+21
+22
+
+23
+24
+
+25
+
+Nipples- Uterus Bleeding Lochia- Episioto No. of
+Family
+CompreAny
+Treatment Referred/
+Urine
+If
+Cracked/ tenderne
+Planning
+hensive
+other
+provided admitted, discharged, passed
+P/VHealthy/ my/Tear- IFA
+Normal
+ssExcessive
+foul
+Healthy/I tabs counseling counseling complica for the
+reason
+next date
+provided tions ,pl. complicati and place
+Present / / normal smelling nfected given including
+for visit
+follow-up
+(y/n)
+specify
+on
+absent
+on PPIUCD
+
+Mother
+
+Maternal and Newborn Health Toolkit
+
+3) PNC Register...continued
+
+Annexure 4
+
+105
+
+106
+
+Annexure 4
+
+26
+
+27
+
+28
+
+29
+
+30
+
+31
+
+32
+
+33
+
+34
+
+35
+
+36
+
+Stool Diarrhea Vomiting Convul Activity Sucking Breathing Chest Tempe Jaun Conditi
+Any Treatm Referred/
+Skin
+If
+in
+passed
+sions (good (good/ (fast/diffi
+rature dice on of pustules other ent admitte, discharged
+cult) drawing
+/lethar poor)
+umbili Present/a com provide reason , next date
+Present
+gic)
+cal
+and
+bsent plica d for
+for visit
+/absent
+stump
+tions compli place
+cation
+
+Newborn
+
+Maternal and Newborn Health Toolkit
+
+3) PNC Register...continued
+
+Maternal and Newborn Health Toolkit
+
+Monthly abstract - PNC register
+1
+
+Total Received PNC care
+
+2
+
+No stayed for 48 hrs
+
+3
+
+No. complication managed
+
+Identified
+
+Managed
+
+In referral
+
+Out referral
+
+Mothers
+No. of anaemia cases
+No. of severe anaemia cases
+No. of hypertensive cases
+No. of cases recorded with bleeding p.v./
+haemorrhage
+No. of cases recorded with infections at the
+episiotomy site/suture site
+No. of cases with any other complications
+Neonates
+Fever
+Jaundice
+Diarrhoea
+Pneumonia
+Others
+4
+
+Referral cases
+Mothers
+Neonates
+
+5
+
+No. of PPIUCD insertions
+
+Annexure 4
+
+107
+
+Maternal and Newborn Health Toolkit
+
+4) Immunization Registers to be maintained separately, as per RI
+programme.
+
+108
+
+Annexure 4
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+Name
+S. Name Address Date
+If
+Name & Whether Whether Reason Condition Name &
+Mode of Remarks
+for
+No.
+the
+of
+and
+and referred of the designation
+advanced
+of patient designation referred
+patient contact time case is a health of referring patient information referral at time of Health transport –
+came
+number
+of pregnant facility
+Health
+received
+of
+Official
+(Govt.
+with a
+of
+arrival women/ referred Official/
+from
+receiving attending ambulance
+patient
+child, ID from Functionary referral
+referring
+the case on
+/PPP/
+slip
+No.
+facility
+receiving
+vehicle
+(MCTS*)
+/arrival
+arranged
+by patient)
+
+Name of the Receiving Health Facility :
+
+Register for cases referred from other health facility (to be maintained at receiving facility)
+
+Maternal and Newborn Health Toolkit
+
+5) Receiving facility register
+
+Annexure 4
+
+109
+
+110
+
+Annexure 4
+
+Name of patient
+
+2
+
+S.No.
+
+1
+
+3
+
+Address and
+contact number
+of patient
+4
+
+Date of
+admission
+5
+
+Reason for
+admission
+
+Name of the receiving health facility :
+
+6
+
+Reason for
+referral
+7
+
+Condition of
+patient at time
+of referral
+
+Register for referral to other/higher health facility (to be maintained at referring facility)
+
+8
+
+Date and time
+of referral
+
+Maternal and Newborn Health Toolkit
+
+6) Referring facility register
+
+9
+
+Name of the
+health facility
+referred to
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+Whether prior If Yes, name of Mode of referral Provided/arrang
+Name &
+Name of the
+Transport –
+designation of accompanying information sent
+ed by Govt,
+the person
+(Govt.
+referring Health person (official
+whether free
+to referral
+spoken to and
+Official/
+(Y/N)
+or relative)
+facility (Y/N) contact number ambulance/PPP
+/ vehicle
+Functionary
+arranged by the
+patient)
+
+Name of the receiving health facility :
+
+Register for referral to other/higher health facility (to be maintained at referring facility)
+
+16
+
+Remarks
+
+Maternal and Newborn Health Toolkit
+
+6) Referring facility register...continued
+
+Annexure 4
+
+111
+
+Maternal and Newborn Health Toolkit
+
+Annexure 5 | Referral slip
+Referral slip
+Name of the referring facility:
+Address:
+Telephone:
+Name of the patient ___________________________________Age: ______Yrs: __________
+Father’s/Husband’s Name; ______________________________________________________
+Address: ____________________________ Contact no. _____________________________
+Referred on ____/____/____ (d/m/yr) at _______________ (time) to ____________________
+__________________________________________ (Name of the facility) for management.
+
+Provisional Diagnosis:
+
+Admitted in the referring facility on ___/___/___ (d/m/yr) at ________ (time) with chief
+complaints of:
+l
+_________________________________
+l
+_________________________________
+l
+_________________________________
+Summary of management (Procedures, Critical interventions, drugs given for management):
+l
+Blood group:
+l
+Hb:
+l
+Urine R/E:
+l
+Others
+Condition at time of referral:
+Consciousness:
+
+Temp:
+
+Pulse:
+
+BP:
+
+Others (specify): ______________________________________________________________
+Information on referral provided to the institution referred to: Yes/No
+If yes, then name of the person spoken to: __________________________________________
+Mode of transport for referral: Govt./PPP/Vehicle arranged by patient:
+
+Signature of Referring physician/Health functionary
+(Name/Designation/Stamp)
+112
+
+Annexure 5
+
+Maternal and Newborn Health Toolkit
+
+Annexure 6 | Sample duty roster: MO, nursing staff and
+support staff
+Duty roster
+Name of facility________________________
+
+Roster duration____________________
+
+Date/Day
+
+8 am–2 pm/
+morning
+
+2 pm–8 pm/
+afternoon
+
+8 pm–8 am/night
+
+Labour
+Room
+
+Labour
+Room
+
+Labour
+Room
+
+Staff on duty
+
+Monday
+
+MO
+SN
+Support staff
+
+Tuesday
+
+MO
+SN
+Support staff
+
+Wednesday
+
+MO
+SN
+Support staff
+
+Thursday
+
+MO
+SN
+Support staff
+
+Friday
+
+MO
+SN
+Support staff
+
+Saturday
+
+MO
+SN
+Support staff
+
+Sunday
+
+MO
+SN
+Support staff
+
+Wards
+
+Wards
+
+Wards
+
+Note:
+l Duties will be changed only with prior permission
+l Being absent from the duty without sanctioned leave shall be considered as absent
+l Duties can be swapped mutually only with prior intimation to the M/wing in-charge
+l Implementation of duty roster is the responsibility of Maternity wing in-charge
+
+Signed
+CS/BMO
+Maternity wing in-charge
+Annexure 6
+
+113
+
+Maternal and Newborn Health Toolkit
+
+Annexure 7 | Sample of handing/taking over register
+Date:
+Shifts
+
+7.30
+am–2pm/morning
+
+Supplies
+
+Available
+
+1.30 pm–8 pm/
+afternoon
+
+Functional Available
+
+Functional
+
+7.30 pm–8 pm/night
+Available Functional
+
+BP apparatus
+Stethoscope
+Foetoscope
+Thermometer
+Torch
+Bag and mask
+Baby weighing
+scale
+6 trays
+Warmer
+Suction apparatus
+Laryngoscope
+Oxygen cylinder
+Referrals
+Remarks
+Checked & found
+functional.
+Information about
+complicated cases
+and women in
+labour
+Sign:
+Note:
+I.
+During change of shifts, the LR staff should properly hand-over the details of patients admitted
+in maternity wing. Status of drugs, consumable and instrument should also be included in the
+handing over/taking over process.
+ii.
+Leaving staff should have 30 minutes handover with the new staff.
+iii. In-charge should also be responsible to maintain a “handing over/taking over” register in the
+Labour room. A sample is shown here.
+iv.
+Replenish the drugs and consumables during each shift change.
+
+114
+
+Annexure 7
+
+Maternal and Newborn Health Toolkit
+
+Annexure 8 | Skill stations
+I.
+
+Managing complication
+
+1.
+
+ABC approach
+
+2.
+
+Identification & management of shock (IV line & Blood transfusion,
+catheterization)
+
+II.
+
+Antenatal skill station
+
+1.
+
+Pregnancy test kit
+
+2.
+
+Lab – Hb, urine, Malaria estimation
+
+3.
+
+Blood Pressure & Weight
+
+4.
+
+Calculation of EDD
+
+5.
+
+Abdominal Examination & FHS
+
+III.
+
+Intra-natal care
+
+1.
+
+Preparation of labour room ( Delivery kit / patient)
+
+2.
+
+PV examination includes cervical dilatation
+
+3.
+
+Normal Delivery
+
+4.
+
+AMTSL & Checking placenta
+
+5.
+
+Plotting & Interpreting partograph
+
+6.
+
+Providing MgSO4 for eclampsia management
+
+7.
+
+Episiotomy repair
+
+8.
+
+PPH management (Abdominal aortic compression, bimanual compression,
+manual removal of placenta, managing atonic uterus with drugs, uterine
+tamponade)
+
+9.
+
+Complicated delivery ( Twin , breech, shoulder dystosia)
+
+IV.
+
+Family planning station: MEC wheel
+
+1.
+
+IUCD ( post-partum & Interval IUD)
+
+V.
+
+Documentation
+
+1.
+
+MCP card
+
+2.
+
+Labour, referral-in and referral-out register
+
+3.
+
+Referral slip
+
+4.
+
+Discharge slip
+
+5.
+
+Blood transfusion form
+
+6.
+
+Handing & taking over
+
+Annexure 8
+
+115
+
+Maternal and Newborn Health Toolkit
+
+VI.
+
+Counseling station
+
+1.
+
+ANC (warning signs, nutrition, breast care, follow up)
+
+2.
+
+Post-partum counseling (breast feeding, mother & baby care, perineal care,
+nutrition & family planning )
+
+3.
+
+Family planning counseling
+
+4.
+
+Immunization
+
+5.
+
+Counseling through GALPAC and IEP
+
+VII. Newborn Care
+1.
+
+ENBC
+
+2.
+
+NB resuscitation till bag and mask
+
+3.
+
+NB resuscitation advanced, ie, chest compression, umbilical cannulation,
+medication and intubation
+
+4.
+
+Temp, weight, length measurement, use of growth chart
+
+5.
+
+Use of radiant warmer
+
+6.
+
+Insertion of NG tube
+
+7.
+
+Use of oxygen cylinder
+
+8.
+
+Phototherapy and assessment of Jaundice
+
+9.
+
+IV line for the newborn
+
+10.
+
+Infusion pump
+
+11.
+
+Pulse oximeter
+
+12.
+
+Nebuliser
+
+VIII. Infection prevention (IMEP)
+
+116
+
+1.
+
+Hand Washing
+
+2.
+
+PPE- gloves
+
+3.
+
+0.5% Chlorine solution
+
+4.
+
+Processing of instruments; Decontamination, cleaning , HLD, Sterilization
+
+5.
+
+Autoclaving
+
+6.
+
+Bio medical waste segregation
+
+7.
+
+Cleaning of walls, Floor, trolley, delivery table, blood soiled linen, OT/ LR
+sterilization
+
+Annexure 8
+
+Maternal and Newborn Health Toolkit
+
+Annexure 9 | Consumables needed for each delivery (Calculate
+for 100 delivery/month)*
+Consumable
+
+Approximate
+quantity/delivery/day
+
+Approximate
+quantity for 100
+deliveries
+
+Pair of gloves
+
+No. of deliveries x 4
+
+400
+
+Disposable syringe with needle (2 ml) equal (=) to no. of deliveries
+
+100
+
+Disposable syringe with needle (5 ml) equal (=) to no. of deliveries
+
+100
+
+Draw sheets
+
+No of deliveries x 2
+
+200
+
+Plastic apron (Disposable)
+
+equal (=) to no. of deliveries
+
+100
+
+Cord clamp
+
+equal (=) to no. of deliveries
+
+100
+
+Disposable mucus extractor
+
+equal (=) to no. of deliveries
+
+100
+
+Baby wrapping sheets
+
+No. of deliveries x 2
+
+200
+
+Disposable nasogastric tube
+
+equal (=) to no. of deliveries
+
+100
+
+Sanitary pads
+
+No. deliveries x 6
+
+600 (100 packs
+containing 6 each)
+
+Sterile urinary catheter (Foley's)
+
+No. of deliveries/10
+
+10
+
+Chromic catgut “0”
+
+No. of deliveries/2
+
+50
+
+Disposable syringe with needle
+(10 ml) (+ 20 ml at DH)
+
+No. of deliveries/10
+
+10
+
+Povidone iodine solution (500 ml)
+
+No. of deliveries/10
+
+10
+
+Cetrimide solution (500 ml)
+
+No. of deliveries/10
+
+10
+
+Thread for suture
+
+No. of deliveries/10
+
+10
+
+Cotton rolls (big) (for swabs)
+
+No. of deliveries/8
+
+12
+
+Gauze than 10 meter (gauze piece)
+
+No. of deliveries / 10
+
+10
+
+Identification tag
+
+equal (=) to no. of deliveries
+
+100
+
+Gown for laboring woman
+
+equal (=) to no. of deliveries
+
+100
+
+*While calculating please take into account- 10% wastage factor
+Annexure 9
+
+117
+
+Maternal and Newborn Health Toolkit
+
+Annexure 10 | 100 bedded MCH wing for providing
+comprehensive RMNCH Services
+100 bedded MCH wing at DH/DWHs, while 50 bedded at sub-district hospitals
+and 30 bedded at CHC levels. For the 100 bedded MCH Wing at existing DH/
+DWH, requirements will be : The MCH Centre will be created within the premises
+of the existing District Hospital/District women's Hospital/SDH
+l
+
+OPD clinic for MCH wing –
+
+Consultancy rooms –MH, CH, FP, Comprehensive counseling rooms including HIV
+counseling with space for examinations and privacy, IEC material/TV
+ARSH clinic
+Sufficient waiting and sitting area
+Computerized registration area with facility for direct registration in LR also as per
+need
+l
+
+Immunization room
+
+l
+
+Labor rooms with facility for direct entry as well as Internal entry from Ward
+
+l
+
+Pre-delivery waiting beds – 5 bedded
+Normal (Aseptic) LR – 8 table
+Septic LR – 2 table
+
+Post delivery Observation Room – 5–10 bedded
+l
+
+2 ANC Wards – 30 bedded
+Beds, lockers, side tables, space for attendant, stool with attendant's cot
+
+118
+
+l
+
+Pre-delivery waiting beds – 5 bedded
+
+l
+
+1 Pediatric Ward –15 bedded
+
+l
+
+Eclampsia room/High dependency unit-2 bedded
+
+l
+
+Obstetric ICU – 6 bedded
+
+l
+
+Private Ward – 10 beds
+
+l
+
+SNCU – In-born, out-born and step down – 12 bedded
+
+l
+
+New Born Care Corner in Labour Room and OTs
+
+l
+
+Blood Storage Unit – 1 Small Room – linkage with facility for emergency crossmatching (Blood Bank in main Hospital ) –Blood Bank Refrigerator
+
+l
+
+USG Room
+
+l
+
+Lab Facility with sample collection area
+
+l
+
+1 OT Complex including scrubbing, changing, sterilization, pre and post op
+room
+n
+
+Major OT – 2 Tables
+
+n
+
+Minor OT – 2 Tables
+
+Annexure10
+
+Maternal and Newborn Health Toolkit
+
+l
+
+1 Surgical post operative room – 10 bedded
+
+l
+
+Post-partum ward/room – 5 bedded (for family planning operations)
+
+l
+
+2 Doctors Duty Room – For night duty – 2 beds each for male and female
+doctors
+
+l
+
+Nursing Stations
+
+l
+
+Academic Section: Trainings Halls /Seminar Room & Lecture Hall with all
+latest AV Aids – 30 seater
+
+l
+
+Library cum seminar room
+
+l
+
+Skill Station/Lab of about 1,000 sq. Feet-30 tables (of 3x2 feet each)
+
+l
+
+Toilets in wards, OPD, LR, OT, waiting area for p.w. and attendants
+
+l
+
+Stores
+
+l
+
+Drinking water coolers, water supply
+
+l
+
+Waiting area for attendants, TV
+
+l
+
+Pantry
+
+l
+
+Can be ground floor +1 or G + 2; Space for trolley movement/ramps /lifts
+staircases
+
+l
+
+Ambulance drivers room
+
+l
+
+Help Desk/Sahiya Help Desk (in OPD wing /or near entrance)
+
+l
+
+ASHA griha/room with 6 beds (Dormitory with Bathroom)
+
+l
+
+Chamber for 4 Sr. Consultants–Single person
+
+l
+
+Staff room rne (For other staff–6-8 seating capacity)
+
+l
+
+Record room and office (Two)
+
+Air Cooling/Air-conditioned rooms/central air conditioning (OT, Post–operative
+rooms, LR, SNCU etc)
+Oxygen supply in the OTs/Labour Rooms and ICUs/Oxygen concentrator in LR and
+OTs
+l
+
+Flow of staff, patients and attendants to be channelized to minimize
+contamination
+
+Sufficient lighting designs for electricity conservation
+Provision of uninterrupted power supply/Generator Room with supply to all essential
+areas
+Public Address System
+Disabled friendly, Fire–fighting aids, emergency evacuation plans
+l
+
+Equipment for above designated areas
+
+Annexure 10
+
+119
+
+Maternal and Newborn Health Toolkit
+
+Annexure 11 | Bed head ticket (Maternity ward)
+Name:
+
+Admission Number:
+
+Husband's/ Guardian's name:
+
+Mother ID Number (MCTS):
+
+Age:
+
+JSY Registration Number:
+
+Address:
+Phone/ Mobile number:
+Date of admission:
+Date of discharge:
+Reason for admission:
+
+Date and time of delivery/any other obstetric procedure:
+Type of Delivery: Normal/Assisted/LSCS:
+Outcome of delivery (live birth/still birth/abortion):
+Sex of baby: (M/F)
+Weight of baby: in gms./Kgs.)
+Birth-day Dose:
+OPV:
+
+BCG:
+
+Hepatitis B:
+
+Vitamin K:
+
+Date on which birth-day dose administered:
+PPIUCD inserted on:
+Name of unit In charge:
+Name of assisting doctor:
+Name of ASHA:
+If referred out: Referral Note, indicating reason and place of referral:
+
+120
+
+Annexure11
+
+Maternal and Newborn Health Toolkit
+
+Admission Notes
+Whether came by referral, if yes please specify the facility and indication of
+referral:
+
+Complaints at the time of admission:
+
+LMP and EDD:
+
+Obstetric complication in previous pregnancy: If yes, then Please tick (a)
+o
+
+APH
+
+o
+
+Eclampsia
+
+o
+
+PIH
+
+o
+
+Anaemia
+
+o
+
+Obstructed labour
+
+o
+
+PPH
+
+o
+
+Abortion/still births/congenital anomaly
+
+o
+
+Any other, please specify
+
+Past History: If yes, then Please tick (a)
+o
+
+TB
+
+o
+
+Hypertension
+
+o
+
+Heart disease
+
+o
+
+Diabetes
+
+o
+
+Asthma
+
+o
+
+Any other, please specify
+
+History of:
+o
+
+Infertility/C- Section/Twins/Breach/Blood transfusion
+
+o
+
+Please also specify other significant history:
+
+Family history (if significant):...........................................................................
+
+Annexure 11
+
+121
+
+Maternal and Newborn Health Toolkit
+
+Allergies/adverse reactions, if any:.....................................................................
+Treatment prescribed/taken before admission:....................................................
+Report of Investigations done before admission:..................................................
+l Hb...............................................
+
+l Any other (Pregnancy test/Blood Group
+
+l Urine Albumin...............................
+
+& Rh Typing/HIV/Syphilis/HBsAg
+etc).................................................
+
+l Urine Sugar...................................
+l Blood Sugar..................................
+
+Vital Parameters/General Examination at the time of admission:
+l Temperature....................................
+
+l Weight............................................
+
+l BP ................................................
+
+l Pallor..............................................
+
+l Pulse .............................................
+
+l Jaundice.........................................
+
+l Respiration......................................
+
+l Pedal Oedema ................................
+
+Systemic Examination:
+l
+
+Heart........................................................................................................
+
+l
+
+Lungs.......................................................................................................
+
+l
+
+Breast......................................................................................................
+
+Abdominal Examination:
+l
+
+Fundal height (gestational period):...............................................................
+
+l
+
+Lie/presentation:........................................................................................
+
+l
+
+Foetal movement: Normal/Increased/Decreased/Absent ..................................
+
+l
+
+Foetal Heart Rate/minute............................................................................
+
+P/V Examination:...........................................................................................
+If in labour, date and time of onset of labour
+Provisional diagnosis:......................................................................................
+Investigation advised:.....................................................................................
+Treatment advised:..........................................................................................
+Remarks: ......................................................................................................
+
+122
+
+Annexure11
+
+Maternal and Newborn Health Toolkit
+
+Continuation Sheet
+
+Annexure 11
+
+123
+
+Maternal and Newborn Health Toolkit
+
+Delivery Note
+l
+
+Outcome of delivery (FT Live birth/ /Still birth/ Abortion)
+
+l
+
+Date and time of delivery/Abortion
+
+l
+
+Gestation age in weeks at the time of delivery/abortion
+
+l
+
+Delivery conducted by (name and designation)/ abortion
+
+l
+
+Type of delivery : normal / assisted (specify)/ LSCS/others
+
+l
+
+Complications if any during delivery
+
+l
+
+Any Medical/surgical Interventions (e.g Injectable drugs, ARM etc) given
+
+l
+
+Indication for the intervention
+
+l
+
+Date and time of transfer to post natal ward
+
+l
+
+Condition at transfer to post natal ward.
+
+l
+
+If referred, reason and place for referral (both for mother and baby)
+
+l
+
+Incase of death pl specify Maternal or Neonatal (other than stillbirth),
+
+l
+
+Cause of death and time
+
+l
+
+Remarks, if any
+
+Baby note:
+
+124
+
+l
+
+Did the baby cry immediately after birth? (Y/N)
+
+l
+
+Essential Newborn Care (ENBC) provided: (Y/N)
+
+l
+
+Did the baby require resuscitation? (Y/N)
+
+l
+
+Sex (M/F)
+
+l
+
+Weight (in grams)
+
+l
+
+Time of initiation of Breastfeeding
+
+l
+
+Birth doses:
+n
+
+BCG (Y/N)
+
+n
+
+OPV (Y/N)
+
+n
+
+Vitamin K (Y/N)
+
+n
+
+Hepatitis B (Y/N)
+
+l
+
+Any Congenital Anomaly, please specify
+
+l
+
+Any other complication, please specify
+
+Annexure11
+
+Maternal and Newborn Health Toolkit
+
+Treatment Sheet: to be maintained by the nurses
+Day 1 and Date:
+Medication
+Name
+
+Dosage
+
+Instructions
+Time of
+(Frequency/Route) administration
+
+Signature
+
+Instructions
+Time of
+(Frequency/Route) administration
+
+Signature
+
+Instructions
+Time of
+(Frequency/Route) administration
+
+Signature
+
+Day 2 and Date:
+Medication
+Name
+
+Dosage
+
+Day 3 and Date:
+Medication
+Name
+
+Dosage
+
+Annexure 11
+
+125
+
+Maternal and Newborn Health Toolkit
+
+Recording Sheet for Vital Parameters (Mother)
+(Nurses notes)
+Date &
+time
+
+Vital parameters
+
+Temp
+
+126
+
+Annexure11
+
+Pulse
+
+Urine
+output
+
+BP
+
+Any other Remarks
+observation
+
+Maternal and Newborn Health Toolkit
+
+Operation/Obstetric Procedure Note
+Indication for the procedure
+
+Whether Patient/Guardian explained about the procedure and probable
+consequences:
+
+Consent of patient/ Guardian: (Y/N)
+
+Elective / emergency
+
+Type of anesthesia
+
+Time at. Procedure started
+
+-------
+
+b.. procedure ended--------
+
+Operation Note:
+
+Condition at transfer to ward
+
+Treatment advised:
+
+Signature of doctor conducted the procedure
+
+Annexure 11
+
+127
+
+Maternal and Newborn Health Toolkit
+
+Investigation Report Sheet
+
+128
+
+Annexure11
+
+Maternal and Newborn Health Toolkit
+
+Note on Pre Anesthetic Check up
+
+Annexure 11
+
+129
+
+Maternal and Newborn Health Toolkit
+
+The Simplified Partograph
+Identification Data
+Age
+
+W/0
+
+Name
+
+Reg. No.
+
+Parity
+
+Date & Time of admission:
+
+Date & Time of ROM:
+
+Foetal heart rate
+
+A) Foetal Condition
+200
+190
+180
+160
+150
+140
+130
+120
+110
+100
+90
+80
+
+Amniotic fluid
+
+B) Labour
+Cervix (cm)
+[Plot x]
+
+10
+9
+8
+7
+6
+5
+4
+Hours
+
+Alert
+
+1
+
+2
+
+3
+
+Time
+
+Contractions
+per 10 mins
+
+5
+4
+3
+2
+1
+
+C) Interventions
+Drugs and IV
+fluids given
+D) Maternal Condition
+
+Pulse
+and
+BP
+
+180
+160
+150
+140
+130
+120
+110
+100
+90
+80
+70
+60
+
+Temp ºC
+
+130
+
+Annexure11
+
+on
+
+Acti
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+Maternal and Newborn Health Toolkit
+
+Notes of Post-Partum Care of the mother
+Note: Please Tick, where ever applicable or put note
+Day 1
+Morning
+
+Day 2
+Evening
+
+Morning
+
+Evening
+
+Any complaints
+
+Pulse Rate
+Blood Pressure
+Temperature
+Pallor
+Breasts-Soft/Engorged
+Nipples-Cracked/Normal
+Uterus tendernessPresent/absent
+Bleeding P/VExcessive/normal
+Lochia-Healthy/foul smelling
+Episiotomy/TearHealthy/Infected
+Family Planning counseling
+Complications, if any, please
+specify Referral
+Treatment given
+Signature of attending nurse
+Signature of treating doctor
+
+Annexure 11
+
+131
+
+Maternal and Newborn Health Toolkit
+
+Care of baby*
+Day 1
+Morning
+Urine passed*
+Stool passed*
+Diarrhea*
+Vomiting*
+Convulsions*
+
+Activity (good/lethargic/no response
+on stimulation)
+Sucking (good/poor)
+Breathing (fast/difficult)
+Chest indrawing (Present/absent)
+Temperature
+Jaundice*
+Condition of umbilical stump
+Skin pustules *
+Any - complications
+
+Signature of attending nurse
+*- Please Tick
+
+132
+
+Annexure11
+
+Evening
+
+Day 2
+Morning
+
+Evening
+
+Maternal and Newborn Health Toolkit
+
+Discharge Slip
+Name of the SC/PHC/CHC/FRU/DH:
+OPD/Emer. Reg. No.:__________________
+Name of the Mother: ____________________________________________________________
+Age: _______________ yrs
+Address: ______________________________________________________________________
+_______________________________________________________________________________
+Admission:
+
+Date
+
+_____/____/_______
+
+Time:
+
+__________________
+
+Delivery:
+
+Date
+
+_____/____/_______
+
+Time:
+
+__________________
+
+Discharge:
+
+Date
+
+_____/____/_______
+
+Time:
+
+__________________
+
+Mode of Delivery:
+□
+
+Normal
+
+□
+
+□
+
+Assisted
+
+LSCS
+
+Indication for:
+Assisted / LSCSl: ______________________________________
+Delivery Outcome:
+□
+
+FTND
+
+□
+
+Stillbirth
+
+□
+
+Abortion
+
+□
+
+Preterm
+
+□
+
+Any other
+
+□
+
+Multiple
+
+Number of Births:
+□
+
+Single
+
+Details of the baby:
+Sex: □ Male
+
+□ Female
+
+BF initiation within 1 hr of birth:
+
+Weight: _______ Kgs _______ gms
+□ Yes □ No
+
+Pre-term – ( in weeks)Still birth- Y/N
+
+Annexure 11
+
+133
+
+Maternal and Newborn Health Toolkit
+
+Any history of complications:
+Mother
+Complications
+
+Y
+
+N
+
+Baby Complications
+
+Y
+
+PPH
+
+Apnea/breathing difficulties
+
+Eclampsia
+
+Cyanosis
+
+Heart disease
+
+Hypothermia
+
+Stroke
+
+Hyperthermia
+
+Epilepsy/seizure
+
+Failure to cry
+
+Anaemia
+
+Lethargy
+
+Any other
+
+Any other
+
+N
+
+Investigation done:
+Results
+Investigations done
+Hb
+Blood group
+Urine analysis
+Blood tests for HIV
+Blood sugar
+Serum Bilirubin
+Any other
+Ultrasound- (If conducted, reason & finding)
+
+134
+
+Annexure11
+
+Mother
+
+Baby
+
+Maternal and Newborn Health Toolkit
+
+Referral for mother and or baby:
+Mother: □ Yes □ No
+Baby:
+
+□ Yes □ No
+
+Referral facility: ____________________________________ PHC/CHC/DH/Pvt Hosp
+Reasons for referral: _____________________________________________________
+At discharge time condition of:
+Mother:
+
+□ Stable
+
+□ Not stable
+
+Baby:
+
+□ Stable
+
+□ Not stable
+
+Postnatal Care Provided
+Birth-day Dose: □ OPV
+
+□ BCG
+
+□ HEP B
+
+□ VIT K
+
+Family Planning counseling provided:
+
+□ Yes □ No
+
+PPIUCD Insertion done on---------Additional advice given at time of discharge:
+_______________________________________________________________________
+Next follow-up: Date _____/____/_______
+
+Place: ___________________________
+
+Discharging Health Care Provider:
+Name:
+
+________________________________________________________
+
+Signature:
+
+________________________________________________________
+
+Designation:
+
+________________________________________________________
+
+Phone number: ________________________________________________________
+Date _____/____/_______
+
+Time: ___________________
+
+Annexure 11
+
+135
+
+Maternal and Newborn Health Toolkit
+
+Annexure 12| Safe Birthing Checklist:
+Safe Birthing Checklist
+Check 1
+
+On Admission
+
+Instructions: 1. Put the tick þ in appropriate box
+2. Follow the information given on right side for
+reference
+
+Patient Name .........................................
+Registration No. ......................................
+
+Does Mother need referral?
+o No
+o Yes, organized
+
+Refer to FRU if any of following danger signs are
+present and state reason on transfer note:
+l Vaginal bleeding
+l Severe abdominal pain
+l High fever
+l History of heart disease
+l Severe headache and
+or other major illnesses
+blurred vision
+l Difficulty in breathing
+l Convulsions
+
+Partograph started?
+o No, will start at ³ 4cm
+o Yes
+
+Start when cervix ³ 4 cm
+l Every 30 min plot contractions, FHS, and
+maternal pulse
+l Every 4 hours: plot temperature, blood pressure,
+and cervical dilation in cm (cervix diseases ³ 1
+cm/hr)
+
+Does Mother need:
+Antibiotics?
+o No
+o Yes, given
+
+Give antibiotics to Mother if:
+0
+0
+l Mother's temperature > 38 c (>100.4 F)
+l Foul-smelling Vaginal discharge
+l Rupture of membranes >12 hrs without labor or
+>18 hrs with labour
+l Labor > 24 hrs on obstructed labor
+l Rupture of membranes <37 wks gestation
+
+Magnesium sulfate?
+o No
+o Yes, given
+
+Give first dose and then refer immediately to FRU if
+Mother has:
+l If diastolic BP is ³ 110 mm Hg and 3 +
+proteinuria
+l Convulsions
+
+What is HIV status of Mother?
+o Positive
+o Negative
+o Status unknown, HIV test advised
+
+If Mother is HIV positive:
+l Give Nevirapine
+l If not available, refer the patient immediately after
+birth
+
+Are soap, water and gloves available?
+o No
+o Yes, I will wash hands and wear gloves for each vaginal exam
+
+o Presence of birth companion at birth encouraged.
+Call for help if any of
+o Confirmed that Mother or
+
+companion will call for help during
+labour if needed
+
+Bleeding
+Severe abdominal pain
+l Difficulty in breathing
+l Severe headache and
+blurred vision
+l
+
+l
+
+l
+
+l
+
+Urge to push
+Cannot empty bladder
+frequently
+
+Completed by ...................................Date......................
+
+136
+
+Annexure12
+
+Maternal and Newborn Health Toolkit
+
+Check 2
+
+Just Before Pushing (or Before Caesarean)
+Give antibiotics to Mother if any of:
+0
+0
+l Mother's temperature > 38 c (>100.4 F)
+l Foul-smelling vaginal discharge
+l Rupture of membranes >18 hrs with labor
+l Labor > 24 hrs on obstructed labor now
+l Cesarean section
+
+Does Mother need:
+Antibiotics?
+o No
+o Yes, given
+
+Give first dose and then refer immediately to
+FRU if Mother has:
+l If diastolic BP is ³ 110 mm Hg and 3 +
+proteinuria
+l Convulsions
+
+Magnesium sulfate?
+o No
+o Yes, given
+
+Confirm essential supplies are at bedside:
+For Mother
+o Gloves
+o Soap and clean water
+o Oxytocin 10 units in syringe
+o Pads for Mother
+
+Prepare to care for Mother immediately after birth
+1. Confirm single baby only (not multiple birth)
+2. Give Oxytocin IM within 1 minute
+3. Massage uterus other placenta is delivered
+4. Confirm uterus is contracted
+
+For Baby
+o Clean towel
+o Sterile scissors/blade to cut cord
+o Cord ligature
+o Mucus extractor
+o Bag-and-mask
+
+Prepare to care for Baby immediately after birth
+1. Keep the baby dry and warm, give IM or I/V
+2. If not breathing: stimulate and clear airway
+3. If still not breathing:
+a. Clamp and cut the cord
+b. Ventilate with bag-and-mask
+c. Shout for help (Pediatrician/LMO/DDSP)
+trained service provide.
+
+o Assistant identified and ready to help at birth if needed.
+
+Completed by ...................................Date......................
+
+Annexure 12
+
+137
+
+Maternal and Newborn Health Toolkit
+
+Check 3
+
+Soon After birth (within 1 hour)
+
+Is Mother bleeding abnormally?
+o No
+o yes, shout for help
+
+If bleeding > 500ml, or 1 pad soacked in <5 min:
+u Massage uterus
+u Start I/V fluids
+u Treat cause
+u If placenta delivered or completely, retained: give
+IM or I/U Oxytocin, stabilize, and refer to FRU
+u It placenta is incomplete: remove if any visible
+pieces, and refer immediately to FRU
+
+Does Mother need:
+Antibiotics?
+o No
+o Yes, given
+
+Give antibiotics to Mother if manual removal of
+placenta performed, or if Mother's temperature ³
+380c (>100.40 F) and any of:
+u Chills
+u Foul-smelling Vaginal discharge
+
+Megneslum sulfate?
+o No
+o Yes, given
+
+Give first dose and then refer immediately to FRU, if
+Mother has:
+l If diastolic BP is ³ 110 mm Hg and 3 +
+proteinuria
+l Convulsions
+
+Does Baby need:
+Antibiotics?
+o No
+o Yes, given
+
+Give Baby antibiotics if antibiotics were given to
+Mother, or if Baby has any of:
+l Breathing too fast (>60/min) or too slow
+(<30/min)
+l Chest: in-drawing, grunting, or convulsions
+l Looks sick (lethargic or irritable)
+0
+l Too cold (Baby's temp <35 C and not rising after
+warming) or too hot (Baby's temp>350c)
+
+Referral?
+o No
+o Yes, organized
+
+Refer Baby to FRU if:
+l Any of the above (antibiotics indications)
+l Baby looks yellow, pale or bluish
+
+Special Care and monitoring?
+o No
+o Yes, organized
+
+Arrange special care/monitoring for Baby if any of:
+l Preterm
+l Required
+l Birth wight <2500 gms
+resuscitation
+l Needs antibiotics
+
+Nevirapine?
+o No
+o Yes, given
+
+If mother is HIV + . follow local gudelines for baby
+(prophylaxis to be started within 12 hours after
+birth)
+
+o Started breastfeeding and skin-to-skin contact (if Mother and Baby are well). Importance of
+
+colostrum feeding explained.
+o Danger signs explained and confirmed that Mother/companion will call for help if danger
+
+signs appear. (Refer to "Danger Signs" given under check 4).
+
+Completed by ...................................Date......................
+
+138
+
+Annexure12
+
+Maternal and Newborn Health Toolkit
+
+Check 4
+
+Before Discharge
+
+Is Mothers bleeding controlled ?
+o No: Treat, observe and refer to FRU, if needed
+o Yes: ............................................................
+
+Does Mother need antibiotics?
+o No
+o Yes: Give antibiotics and delay
+discharge
+
+Give antibiotics to Mother if her temperature ³ 380c
+or >100.40 F and any of:
+u Chills
+u Foul-smelling vaginal discharge
+
+Does Baby need antibiotics?
+o No
+o Yes: Give antibiotics, delay
+discharge, and refer to FRU
+
+Give Baby antibiotics if baby has any of:
+u Breathing too fast (>50/min) or too slow
+(<3cm/min)
+u Chest: in-drawing, grunting, or convulsions
+u No movement on stimulation
+0
+u Too cold (Baby's temp <35 c) and not rising after
+warming) or too hot (Baby's temp>350c)
+u Stopped breastfeeding well
+u Umbilicus redness extending to skin or pus
+discharge
+
+Is Baby feeding well?
+o No: Help in baby feeding, delay discharge and refer to FRU if needed
+o Yes, teach Mother Exclusive breastfeeding
+o Home transport and follow-up for Mother and Baby arranged.
+o Confirmed that BCG and Polio first dose given to Baby.
+o Family planning options discussed
+
+and offered to mother:
+
+LAM
+IUCD
+u Female Sterilization
+u
+
+u
+
+OCP
+Condoms
+u Male Sterilization
+u
+
+u
+
+o Danger signs explained and confirmed that Mother/Companion will seek help, if
+
+danger signs appear after discharge.
+
+Danger Signs
+Mother has any of:
+u Bleeding
+u Severe abdominal Pain
+u Severe headache or blurred vision
+u Breathing difficulty
+u Fever or chills
+u Difficulty in emptying bladder
+
+Baby has any of:
+u Fast/diffculy breathing
+u Fever
+u Unusually Cold
+u Stops feeding well
+u Less activity than normal
+u Whole body becomes yellow
+
+Completed by ...................................Date......................
+
+Annexure 12
+
+139
+
+Maternal Health Division
+Ministry of Health & Family Welfare
+Government of India
+Nirman Bhawan
+New Delhi - 110108
+Telefax: 011-23062930
+Website: www.mohfw.nic.in
+
+

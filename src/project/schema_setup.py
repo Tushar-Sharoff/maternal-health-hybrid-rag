@@ -1,12 +1,12 @@
 # src/project/schema_setup.py
 """
 Create Milvus collection with BOTH dense and sparse vectors for hybrid search.
-Dense: TEI embeddings (768D)
+Dense: Local SentenceTransformer embeddings (768D, all-mpnet-base-v2)
 Sparse: BM25 vectors (built-in Milvus BM25)
 """
 
 from pymilvus import MilvusClient, DataType, Function, FunctionType
-from .config import client, COLLECTION_NAME, TEI_ENDPOINT
+from .config import client, COLLECTION_NAME
 import logging
 
 logging.basicConfig(level=logging.INFO)
@@ -32,6 +32,7 @@ def create_hybrid_collection():
     schema.add_field("chunk_id", DataType.VARCHAR, max_length=255, is_primary=True)
     schema.add_field("doc_id", DataType.VARCHAR, max_length=255)
     schema.add_field("doc_name", DataType.VARCHAR, max_length=255)
+    schema.add_field("source_id", DataType.VARCHAR, max_length=255)
     schema.add_field("chunk_index", DataType.INT64)
     schema.add_field("chunk_text", DataType.VARCHAR, max_length=65535, enable_analyzer=True)
     schema.add_field("chunk_size", DataType.INT64)
@@ -43,7 +44,7 @@ def create_hybrid_collection():
     schema.add_field("embedding_model", DataType.VARCHAR, max_length=200)
     schema.add_field("created_at", DataType.VARCHAR, max_length=50)
     
-    # === Dense Vector Field (from TEI) ===
+    # === Dense Vector Field (local all-mpnet-base-v2) ===
     schema.add_field(
         field_name="dense_vector",
         datatype=DataType.FLOAT_VECTOR,
@@ -56,18 +57,6 @@ def create_hybrid_collection():
         datatype=DataType.SPARSE_FLOAT_VECTOR
     )
     
-    # === TEI Function (Dense Embeddings) ===
-    tei_function = Function(
-        name="tei_func",
-        function_type=FunctionType.TEXTEMBEDDING,
-        input_field_names=["chunk_text"],
-        output_field_names=["dense_vector"],
-        params={
-            "provider": "TEI",
-            "endpoint": TEI_ENDPOINT,
-        }
-    )
-    
     # === BM25 Function (Sparse Embeddings) ===
     bm25_function = Function(
         name="text_bm25_emb",
@@ -76,7 +65,6 @@ def create_hybrid_collection():
         function_type=FunctionType.BM25,
     )
     
-    schema.add_function(tei_function)
     schema.add_function(bm25_function)
     
     # === Index Parameters ===
