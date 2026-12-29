@@ -5,6 +5,7 @@ from typing import List, Optional
 import logging
 import pandas as pd
 import docx
+import openpyxl
 import pypdf
 import json
 
@@ -22,6 +23,7 @@ class DocumentReader:
         ".docx": DocumentType.DOCX,
         ".csv": DocumentType.CSV,
         ".tsv": DocumentType.TSV,
+        ".xlsx": DocumentType.XLSX,
     }
 
     @staticmethod
@@ -52,6 +54,20 @@ class DocumentReader:
             elif doc_type == DocumentType.DOCX:
                 doc = docx.Document(file_path)
                 content = "\n".join([para.text for para in doc.paragraphs])
+            elif doc_type == DocumentType.XLSX:
+                wb = openpyxl.load_workbook(file_path, read_only=True, data_only=True)
+                lines = []
+                try:
+                    for sheet_name in wb.sheetnames:
+                        ws = wb[sheet_name]
+                        lines.append(f"[Sheet: {sheet_name}]")
+                        for row in ws.iter_rows(values_only=True):
+                            vals = [str(v).strip() for v in row if v is not None and str(v).strip() != ""]
+                            if vals:
+                                lines.append(" | ".join(vals))
+                finally:
+                    wb.close()
+                content = "\n".join(lines)
 
             return Document(
                 id=doc_id,

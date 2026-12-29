@@ -91,6 +91,7 @@ class ChunkingService:
                 chunk_text = json.dumps(current_rows, ensure_ascii=False)
                 chunk = Chunk(
                     doc_name=document.title,
+                    source_id=document.title,
                     id=f"{document.id}_chunk_{start_idx}",
                     doc_id=document.id,
                     #doc_name=document.title,
@@ -114,6 +115,7 @@ class ChunkingService:
             chunk_text = json.dumps(current_rows, ensure_ascii=False)
             chunk = Chunk(
                 doc_name=document.title,
+                source_id=document.title,
                 id=f"{document.id}_chunk_{start_idx}",
                 doc_id=document.id,
                 #doc_name=document.title,
@@ -200,6 +202,7 @@ class ChunkingService:
                 
                 chunk = Chunk(
                     doc_name=document.title,
+                    source_id=document.title,
                     id=f"{document.id}_chunk_{i}",
                     doc_id=document.id,
                     #doc_name=document.title,
@@ -228,6 +231,7 @@ class ChunkingService:
 
                 chunk = Chunk(
                     doc_name=document.title,
+                    source_id=document.title,
                     id=f"{document.id}_chunk_{i}",
                     doc_id=document.id,
                     #doc_name=document.title,

@@ -12,18 +12,22 @@ import logging
 import time
 import os
 from pathlib import Path
-from typing import List, Dict, Any, Iterator
+from typing import List, Dict, Any, Iterator, Optional
 import sqlite3
 from queue import Queue
 from dataclasses import dataclass, field
 from datetime import datetime
 import threading
+import torch
+from sentence_transformers import SentenceTransformer
 
 from .config import client, COLLECTION_NAME
 from project.pydantic_models import ProcessingConfig, Document, DocumentType
 from project.doc_reader import DocumentReader
 from project.chunker import ChunkingService
 from project.chunk_cleaner import clean_chunks_before_embedding
+
+EMBEDDING_MODEL_NAME = os.getenv("EMBEDDING_MODEL") or "sentence-transformers/all-mpnet-base-v2"
 
 logging.basicConfig(
     level=logging.INFO,
@@ -182,12 +186,18 @@ class StreamingPipeline:
     def __init__(self, config: ProcessingConfig, num_consumers: int):
         self.config = config
         self.insert_batch_size = 50  # REDUCED: Start with 50 chunks per batch
-        self.max_tokens_per_chunk = 380  # TEI limit: max 380 tokens per chunk
+        self.max_tokens_per_chunk = 380  # Model limit (all-mpnet-base-v2 max 384 tokens)
         self.queue_max_size = 1500  # Bounded queue (blocks when full)
         self.num_consumers = num_consumers 
         self.chunk_queue = Queue(maxsize=self.queue_max_size)
         self.metrics = PipelineMetrics()
         self.stream_chunk_size_mb = 10  # Read files in 10MB chunks
+        self.embed_lock = threading.Lock()
+        self.embedding_model_name = EMBEDDING_MODEL_NAME
+        logger.info(f"Loading local embedding model: {self.embedding_model_name}")
+        self.embedding_model = SentenceTransformer(self.embedding_model_name, device="cpu")
+        self.embedding_model.eval()
+        logger.info("✅ Local embedding model loaded")
         self._connect_to_milvus()
     
     def _connect_to_milvus(self):
@@ -281,14 +291,26 @@ class StreamingPipeline:
         logger.info(f"│  Queue size: {self.chunk_queue.qsize()}/{self.queue_max_size}")
         logger.info(f"│  Total processed so far: {self.metrics.total_chunks}")
         
-        # Prepare data
+        # Prepare data and compute dense embeddings locally
         prep_start = time.time()
+        texts = [chunk.get("chunk_text", "") for chunk in chunks]
+        with self.embed_lock:
+            with torch.no_grad():
+                dense_vectors = self.embedding_model.encode(
+                    texts,
+                    batch_size=min(len(texts), 32),
+                    show_progress_bar=False,
+                    convert_to_numpy=True,
+                    normalize_embeddings=True,
+                )
+
         data = []
-        for chunk in chunks:
+        for chunk, dense_vec in zip(chunks, dense_vectors):
             row = {
                 "chunk_id": chunk.get("chunk_id", chunk.get("id")),
                 "doc_id": chunk.get("doc_id", ""),
                 "doc_name": chunk.get("doc_name", ""),
+                "source_id": chunk.get("source_id") or chunk.get("doc_name", ""),
                 "chunk_index": chunk.get("chunk_index", 0),
                 "chunk_text": chunk.get("chunk_text", ""),
                 "chunk_size": chunk.get("chunk_size", 0),
@@ -297,13 +319,14 @@ class StreamingPipeline:
                 "chunk_overlap": chunk.get("chunk_overlap", 0),
                 "domain": chunk.get("domain", "general"),
                 "content_type": chunk.get("content_type", "text"),
-                "embedding_model": "tei-bm25-hybrid",
+                "embedding_model": self.embedding_model_name,
                 "created_at": chunk.get("created_at", ""),
+                "dense_vector": dense_vec.tolist(),
             }
             data.append(row)
         prep_time = time.time() - prep_start
         
-        logger.info(f"│  Data preparation: {prep_time:.3f}s")
+        logger.info(f"│  Data preparation + embedding: {prep_time:.3f}s")
         
         # Insert to Milvus
         insert_start = time.time()
@@ -311,7 +334,7 @@ class StreamingPipeline:
             result = client.insert(
                 collection_name=COLLECTION_NAME,
                 data=data,
-                timeout=180  # FIX: Added comma and 3-minute timeout for TEI
+                timeout=180
             )
             insert_time = time.time() - insert_start
             
@@ -359,6 +382,8 @@ class StreamingPipeline:
                 yield from self._stream_process_text_file(file_path, doc_id)
             elif file_ext in ['.tsv']:
                 yield from self._stream_process_tsv_file(file_path, doc_id)
+            elif file_ext in ['.xlsx']:
+                yield from self._stream_process_xlsx_file(file_path, doc_id)
             else:
                 # Fallback to old method for unsupported types
                 logger.warning(f"  ⚠️  Unsupported streaming for {file_ext}, using full read")
@@ -492,6 +517,102 @@ class StreamingPipeline:
         read_time = time.time() - read_start
         self.metrics.total_read_time += read_time
         logger.info(f"  ✅ Streamed {yielded_count} chunks in {read_time:.3f}s")
+
+    def _stream_process_xlsx_file(self, file_path: Path, doc_id: str = None) -> Iterator[Dict[str, Any]]:
+        """Stream process Excel (.xlsx) files sheet-by-sheet in read_only mode."""
+        import openpyxl
+
+        read_start = time.time()
+        base_doc_id = doc_id or f"doc_{file_path.stem}"
+        target_chars = min(self.config.chunk_size, int(self.max_tokens_per_chunk * 3.0 * 0.9))
+        chunk_index = 0
+        yielded_count = 0
+
+        def _emit_chunk(lines_buf: List[str]) -> Iterator[Dict[str, Any]]:
+            nonlocal chunk_index, yielded_count
+            text = "\n".join(lines_buf).strip()
+            if not text:
+                return
+            chunk_dict: Dict[str, Any] = {
+                "chunk_id": f"{base_doc_id}_chunk_{chunk_index}",
+                "doc_id": base_doc_id,
+                "doc_name": file_path.name,
+                "source_id": file_path.name,
+                "chunk_index": chunk_index,
+                "chunk_text": text,
+                "chunk_size": len(text),
+                "chunk_tokens": len(text.split()),
+                "chunk_method": self.config.chunking_method.value,
+                "chunk_overlap": self.config.chunk_overlap,
+                "domain": "general",
+                "content_type": DocumentType.XLSX.value,
+                "created_at": datetime.now().isoformat(),
+            }
+            chunk_index += 1
+            cleaned = clean_chunks_before_embedding([chunk_dict])
+            if cleaned:
+                for split_chunk in self._split_oversized_chunk(cleaned[0]):
+                    yield split_chunk
+                    yielded_count += 1
+
+        wb = openpyxl.load_workbook(file_path, read_only=True, data_only=True)
+        try:
+            for sheet_name in wb.sheetnames:
+                ws = wb[sheet_name]
+                sheet_prefix = f"[File: {file_path.name} | Sheet: {sheet_name}]"
+                headers: Optional[List[str]] = None
+                buffer: List[str] = [sheet_prefix]
+                buffer_len = len(sheet_prefix)
+
+                for raw_row in ws.iter_rows(values_only=True):
+                    non_empty = [
+                        (idx, str(v).strip())
+                        for idx, v in enumerate(raw_row)
+                        if v is not None and str(v).strip() != ""
+                    ]
+                    if not non_empty:
+                        continue
+
+                    # Detect a clean multi-column header row (if not yet set and values are mostly text)
+                    if headers is None and len(non_empty) >= 2:
+                        non_numeric = sum(
+                            1
+                            for _, val in non_empty
+                            if not val.replace(".", "", 1).replace("-", "", 1).isdigit()
+                        )
+                        if non_numeric >= max(2, len(non_empty) // 2):
+                            headers = [
+                                str(v).strip() if v is not None and str(v).strip() != "" else f"col_{i+1}"
+                                for i, v in enumerate(raw_row)
+                            ]
+                            row_line = "Columns: " + " | ".join(val for _, val in non_empty)
+                        else:
+                            row_line = " | ".join(val for _, val in non_empty)
+                    elif headers is not None:
+                        pairs = []
+                        for idx, val in non_empty:
+                            col_name = headers[idx] if idx < len(headers) else f"col_{idx+1}"
+                            pairs.append(f"{col_name}: {val}")
+                        row_line = " | ".join(pairs)
+                    else:
+                        row_line = " | ".join(val for _, val in non_empty)
+
+                    if buffer_len + len(row_line) + 1 > target_chars and len(buffer) > 1:
+                        yield from _emit_chunk(buffer)
+                        buffer = [sheet_prefix]
+                        buffer_len = len(sheet_prefix)
+
+                    buffer.append(row_line)
+                    buffer_len += len(row_line) + 1
+
+                if len(buffer) > 1:
+                    yield from _emit_chunk(buffer)
+        finally:
+            wb.close()
+
+        read_time = time.time() - read_start
+        self.metrics.total_read_time += read_time
+        logger.info(f"  ✅ Streamed {yielded_count} XLSX chunks in {read_time:.3f}s")
     
     def _fallback_process_file(self, file_path: Path, doc_id: str = None) -> Iterator[Dict[str, Any]]:
         """Fallback for unsupported file types"""
@@ -783,6 +904,7 @@ class StreamingPipeline:
                     "chunk_id": chunk.get("chunk_id"),
                     "doc_id": chunk.get("doc_id"),
                     "doc_name": chunk.get("doc_name"),
+                    "source_id": chunk.get("source_id") or chunk.get("doc_name", ""),
                     "chunk_text": chunk.get("chunk_text", ""),
                     "chunk_tokens": chunk.get("chunk_tokens", 0),
                 }
